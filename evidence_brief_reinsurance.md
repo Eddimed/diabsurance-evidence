@@ -29,8 +29,8 @@ This brief sets out the evidence base, the actuarial implications, and the open 
 
 For people with T1D, access to private BU cover in Germany is restricted:
 
-- **Premium surcharges and risk loadings** are applied by BU insurers; no published source for typical sizes was located (surcharges of 150–200% are commonly quoted in practice, `[unverified]` here)
-- **Outright rejection** is common according to the author's practice experience, particularly for T1D diagnosed in childhood or with any complications `[unverified]`
+- **Premium surcharges and risk loadings** are applied by BU insurers; no published source for typical sizes was located (surcharges of 150–200% are commonly quoted in practice, `[unverified]` here; this is practice experience of the author and could be investigated more systematically)
+- **Outright rejection** is common according to the author's practice experience, particularly for T1D diagnosed in childhood or with any complications `[unverified]`; this could also be investigated more systematically
 - A diabetes-specific BU product exists (myLife Diabetes-BU, ~2019) but is reported to be very expensive; the open question is surcharges that reflect CGM/AID progress
 - An estimated **~340,000 adults with T1D** in Germany plus ~37,000 children and adolescents (DDG Gesundheitsbericht 2025), of whom a substantial working-age majority is potentially insurable
 
