@@ -1,5 +1,7 @@
 # CGM-based risk stratification of type 1 diabetes for life and disability insurance — evidence dossier
 
+**English** · [Deutsch](README.de.md)
+
 **Working draft v1.0, 2026-11-29. Not peer-reviewed.**
 
 This repository collects the evidence behind one idea: for people with type 1 diabetes (T1D) who use a continuous glucose monitor (CGM) or an automated insulin delivery system (AID), better glycaemic control and fewer complications should be reflected in life-insurance (RLV) and occupational-disability (BU) premiums. The CGM Risk Score (CRS) is a proposed way to do that. The material is written for reinsurance and life/disability actuaries, DAV-affiliated reviewers and epidemiologists.
@@ -57,9 +59,3 @@ This repository is a citable snapshot, not an actively maintained project. Relea
 ## Contact
 
 Dr. Bernd Reinhold — bernd.reinhold@diabsurance.de.
-
----
-
-## Kurzfassung (Deutsch)
-
-Dieses Repository sammelt die Evidenz dafür, dass bei Menschen mit Typ-1-Diabetes, die ein CGM oder ein AID-System nutzen, bessere Einstellung und weniger Komplikationen in den Prämien der Risikolebens- und der Berufsunfähigkeitsversicherung berücksichtigt werden sollten. Das Projekt ist pausiert, weil sich kein Versicherer als Partner fand; die Arbeit wird offen veröffentlicht, damit andere sie aufgreifen. Es gibt bereits ein BU-Angebot für Menschen mit Diabetes (myLife Diabetes-BU), es ist aber sehr teuer; es geht um bessere Prämienzuschläge, die den technischen Fortschritt widerspiegeln. Texte stehen unter CC BY 4.0, Skripte unter MIT. Die Fassung ist ein Arbeitsstand ohne Peer-Review; offene Punkte stehen oben unter "Known open items". Das Repository ist ein zitierbarer Stand und kein aktiv gepflegtes Projekt; Korrekturen und neue Quellen sind als Issues willkommen, Antworten können dauern. Der Einstieg ist [`exec_brief_de.md`](exec_brief_de.md).
