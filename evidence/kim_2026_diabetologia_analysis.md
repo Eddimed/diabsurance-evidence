@@ -188,7 +188,7 @@ Adding our own assessments:
 10. **Propensity matching is index-year + age only**, not a richer multivariate match. The headline aHR 0.38 should be interpreted as Cox-adjusted in roughly age-comparable cohorts; the **age-matched sensitivity analysis aHR 0.44 is the more conservative estimate**.
 11. **Time-zero asymmetry** between CGM users (first-Rx date) and non-users (first-E10 date) → potential immortal-time bias; not explicitly addressed.
 12. **Korean device mix** is dominated by Dexcom G5/G6, Medtronic Guardian 3 and Libre 1 — one generation behind the 2026 German market default (Libre 3, Dexcom G7); the effect of newer devices is not tested.
-13. **AID prevalence in this cohort is essentially zero** (the DMJ companion shows 0.4% Korea-wide), whereas German T1D AID prevalence is 23%. The Kim 2026 numbers therefore do not describe a CGM+AID population, and no AID mortality data exist.
+13. **AID prevalence in this cohort is essentially zero** (the DMJ companion shows 0.4% SAP or AID Korea-wide), whereas German T1D AID prevalence is 23%. The Kim 2026 numbers therefore do not describe a CGM+AID population, and no AID mortality data exist.
 14. **Median follow-up 1.6 years is too short for a chronic-mortality story**. The CVD aHR 0.28 is real but is mostly **acute-event prevention** (hypoglycaemia-triggered MI, DKA-induced ACS, CKD acute decompensation) on this timescale, not slowed atherogenesis.
 
 ---

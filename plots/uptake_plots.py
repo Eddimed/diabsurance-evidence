@@ -125,7 +125,7 @@ CGM_TRAJECTORY: dict[str, dict[int, float]] = {
     "Japan":       {2010: 0.5, 2012: 1, 2014: 2,  2016: 5,  2017: 10,
                     2019: 25, 2022: 45, 2024: 48},
     "South Korea": {2010: 0,  2014: 0,  2016: 1,  2018: 3,  2019: 5,
-                    2021: 9,  2022: 11, 2024: 13},
+                    2021: 9,  2022: 11, 2024: 11},   # registry anchor: 10.7 % continuous CGM use, NHIS 2019-22 (Kim DMJ 2025); other points are estimates
     # NL: pump-leader historically; Libre EU 2014 enabled gradual uptake;
     # broad SHI reimbursement post-2016. Best estimate from cgm_uptake_global.md
     # ("Germany, France, UK, Sweden, Netherlands above 70% T1D adult CGM").
@@ -160,8 +160,8 @@ AID_TRAJECTORY: dict[str, dict[int, float]] = {
                     2019: 0,   2020: 1,   2021: 1,   2022: 3,   2023: 5,
                     2024: 7,   2025: 10},
     "South Korea": {2010: 0,   2014: 0,   2016: 0,   2017: 0,   2018: 0,
-                    2019: 0.1, 2020: 0.1, 2021: 0.2, 2022: 0.4, 2023: 0.5,
-                    2024: 0.7, 2025: 1},
+                    2019: 0.1, 2020: 0.1, 2021: 0.2, 2022: 0.4, 2023: 0.4,
+                    2024: 0.4, 2025: 0.4},   # registry anchor: 0.4 % SAP or AID, NHIS 2019-22 (Kim DMJ 2025); no later register data, held flat
     # NL: substantial DIY-AID community (one of the largest per-capita in EU)
     # alongside commercial systems; estimate from aid_uptake_global.md (20-30% adult).
     "Netherlands": {2010: 0,   2014: 0,   2016: 0,   2017: 0.5, 2018: 1,
@@ -316,8 +316,8 @@ def fig_trajectory(output_dir: str, *, show: bool = False) -> None:
                  xy=(2024, 95), xytext=(2018.5, 75),
                  fontsize=9, color="#c43f3f",
                  arrowprops=dict(arrowstyle="->", color="#c43f3f", lw=0.7))
-    ax1.annotate("Korea reimbursement-\nwithout-uptake\n(NHIS 2019; 13% in 2024)",
-                 xy=(2024, 13), xytext=(2018, 23),
+    ax1.annotate("Korea reimbursement-\nwithout-uptake\n(NHIS 2019-22: 10.7% continuous use)",
+                 xy=(2024, 11), xytext=(2018, 23),
                  fontsize=8, color="#555",
                  arrowprops=dict(arrowstyle="->", color="#555", lw=0.6))
     ax1.annotate("DPV anchor:\n3% pediatric (2006)",
@@ -335,8 +335,8 @@ def fig_trajectory(output_dir: str, *, show: bool = False) -> None:
                  xy=(2024, 23), xytext=(2017.5, 32),
                  fontsize=9, color="#1f4e8c",
                  arrowprops=dict(arrowstyle="->", color="#1f4e8c", lw=0.7))
-    ax2.annotate("KR: 0.4% (Kim 2026)",
-                 xy=(2024, 0.7), xytext=(2020, 6),
+    ax2.annotate("KR: 0.4% SAP or AID (NHIS 2019-22)",
+                 xy=(2024, 0.4), xytext=(2020, 6),
                  fontsize=8, color="#555",
                  arrowprops=dict(arrowstyle="->", color="#555", lw=0.6))
     ax2.text(2010.5, 2, "AID essentially nonexistent\nbefore 2016 (only DIY pioneers)",
@@ -517,7 +517,7 @@ def fig_trajectory_absolute(output_dir: str, *, show: bool = False) -> None:
                  xy=(2024, 272), xytext=(2017, 100),
                  fontsize=8, color="#1f4e8c",
                  arrowprops=dict(arrowstyle="->", color="#1f4e8c", lw=0.6))
-    ax1.annotate("KR: ~7.4k\n(low absolute despite NHIS 2019)",
+    ax1.annotate("KR: ~6.3k (11% of ~57k)\n(low absolute despite NHIS 2019)",
                  xy=(2024, 7.4), xytext=(2018, 1.3),
                  fontsize=7, color="#555",
                  arrowprops=dict(arrowstyle="->", color="#555", lw=0.5))
