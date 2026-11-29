@@ -140,6 +140,10 @@ Earliest realistic publication: **2029** — 30–42 months from first contact, 
 
 The research track and any product development are independent: the study will not produce results before 2029 at the earliest and cannot be a prerequisite for a product. An insurer that wants to act on the existing evidence does not have to wait for it.
 
+### Note on AI assistance
+
+Claude (Anthropic, models of the Claude family, used through Claude Code, 2026) was used in preparing this proposal and the underlying evidence memos: for structuring, draft wording, German–English translation, support with literature searches, and for calculations and the scripts behind the figures. The author has reviewed the content and is responsible for it. Not all source citations were checked against the full text, but the essential ones were; the verification status of each source is recorded in `evidence/verification_log.md`. Claude is not an author of this document.
+
 ---
 
 *Contact: Dr. Bernd Reinhold — bernd.reinhold@diabsurance.de — diabsurance.de*

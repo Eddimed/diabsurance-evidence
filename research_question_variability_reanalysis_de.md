@@ -107,3 +107,5 @@ Die Stufe als **Konstruktion** darstellen, nicht als „den DDG-Schwellenwert“
 **Alternative Quellen**: **DPV** (führt zunehmend CGM-/AGP-Kennzahlen – und über denselben Kanal wie die Studie zu den akuten Raten im Forschungsvorschlag, sodass ein Zugang beides tragen könnte); **Okuno 2025**, das Assoziationen pro Kennzahl bereits kontinuierlich statt per 2×2 modelliert, allerdings in einer **gemischten VA-Population mit 65 % T2D / 35 % T1D**, also nur für Richtung und Struktur.
 
 **Warum es sich auch dann lohnt, wenn es scheitert.** Ein Nullergebnis – die CV trägt innerhalb guter mittlerer Einstellung kein unabhängiges Signal – würde den Mehrwert des CRS innerhalb des Bandes wesentlich schwächen, also den Teil, der ihn vom Tarif LD0U unterscheidet. **Deshalb lohnt es sich auch dann, wenn es scheitert.**
+
+**Hinweis zur KI-Unterstützung.** Bei der Erstellung dieses Dokuments wurde Claude (Anthropic) eingesetzt; Zweck, Umfang und Verantwortung sind in der [README](README.md#ki-unterstützung) beschrieben.

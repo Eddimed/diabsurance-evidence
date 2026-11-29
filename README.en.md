@@ -44,7 +44,7 @@ The work was funded under the German Federal Ministry for Economic Affairs' prog
 
 ## AI assistance
 
-Large parts of the memos and briefs were drafted with AI assistance (Claude, Anthropic) and checked by the author. The verification status of each source is recorded per source in `evidence/verification_log.md`; items without a "verified" mark should be treated as unchecked.
+Claude (Anthropic, models of the Claude family, used through Claude Code, 2026) was used in preparing the memos, briefs, research proposal and figure scripts: for structuring, draft wording, German–English translation, support with literature searches, and for calculations and scripts. The author has reviewed the content and is responsible for it. Claude is not an author. Not all source citations were checked against the full text, but the essential ones were; the verification status of each source is recorded per source in `evidence/verification_log.md`, and items without a "verified" mark should be treated as unchecked.
 
 ## Licence
 

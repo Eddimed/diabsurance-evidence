@@ -105,3 +105,5 @@ Present the rung as a **construction**, not as "the DDG threshold". The phenotyp
 **Alternative sources**: **DPV** (increasingly carries CGM/AGP metrics — and the same channel as the acute-rate study in the research proposal, so one approach could carry both); **Okuno 2025**, which already models per-metric associations continuously rather than by 2×2, though in a **mixed 65% T2D / 35% T1D VA population** so direction and structure only.
 
 **Why it is worth doing even if it fails.** A null — CV carrying no independent signal within good mean control — would materially weaken the CRS's within-band value proposition, which is the part that differentiates it from Tarif LD0U. **That is why it is worth running even if it fails.**
+
+**Note on AI assistance.** Claude (Anthropic) was used in preparing this document; purpose, scope and responsibility are described in the [README](README.en.md#ai-assistance).

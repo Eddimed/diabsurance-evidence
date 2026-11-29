@@ -142,6 +142,10 @@ Frühestmögliche realistische Publikation: **2029** – 30–42 Monate ab Erstk
 
 Forschungsspur und eine mögliche Produktentwicklung sind unabhängig voneinander: Die Studie wird frühestens 2029 Ergebnisse liefern und kann keine Voraussetzung für ein Produkt sein. Ein Versicherer, der auf die vorhandene Evidenz reagieren möchte, muss nicht auf sie warten.
 
+### Hinweis zur KI-Unterstützung
+
+Bei der Erstellung dieses Vorschlags und der zugrunde liegenden Evidenzmemos wurde Claude (Anthropic, Modelle der Claude-Familie, eingesetzt über Claude Code, 2026) verwendet: zur Strukturierung, für Entwurfsformulierungen, für die deutsch-englische Übersetzung, zur Unterstützung bei der Literaturrecherche sowie für Berechnungen und Skripte der Abbildungen. Der Autor hat die Inhalte gesichtet und trägt die Verantwortung für sie. Nicht alle Quellenangaben wurden gegen den Volltext geprüft, aber die wesentlichen; der Prüfstatus je Quelle steht in `evidence/verification_log.md`. Claude ist nicht Autor dieses Dokuments.
+
 ---
 
 *Kontakt: Dr. Bernd Reinhold — bernd.reinhold@diabsurance.de — diabsurance.de*

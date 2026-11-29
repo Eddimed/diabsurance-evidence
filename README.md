@@ -44,7 +44,7 @@ Die Arbeit wurde im Rahmen des Programms *Innovationsprogramm für Geschäftsmod
 
 ## KI-Unterstützung
 
-Große Teile der Memos und Briefs wurden mit KI-Unterstützung (Claude, Anthropic) erstellt und vom Autor geprüft. Der Prüfstatus jeder Quelle ist je Quelle in `evidence/verification_log.md` festgehalten; Einträge ohne „verified“-Kennzeichnung sind als ungeprüft zu behandeln.
+Bei der Erstellung der Memos, Briefs, des Forschungsvorschlags und der Abbildungsskripte wurde Claude (Anthropic, Modelle der Claude-Familie, eingesetzt über Claude Code, 2026) verwendet: zur Strukturierung, für Entwurfsformulierungen, für die deutsch-englische Übersetzung, zur Unterstützung bei der Literaturrecherche sowie für Berechnungen und Skripte. Der Autor hat die Inhalte gesichtet und trägt die Verantwortung für sie. Claude ist nicht Autor. Nicht alle Quellenangaben wurden gegen den Volltext geprüft, aber die wesentlichen; der Prüfstatus ist je Quelle in `evidence/verification_log.md` festgehalten, und Einträge ohne „verified“-Kennzeichnung sind als ungeprüft zu behandeln.
 
 ## Lizenz
 

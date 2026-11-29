@@ -80,6 +80,8 @@ Quelle: [`knowledge/actuarial/crs_calibration.md`](knowledge/actuarial/crs_calib
 
 Die Weitergabe setzt die Einwilligung der Person voraus (Art. 9 Abs. 2 lit. a DSGVO). Die rechtlichen Einordnungen in den Briefs (DSGVO, §213 VVG, §20 AGG) sind die Einschätzungen des Autors und **nicht juristisch geprüft**.
 
+**Hinweis zur KI-Unterstützung.** Bei der Erstellung dieses Dokuments wurde Claude (Anthropic) eingesetzt; Zweck, Umfang und Verantwortung sind in der [README](README.md#ki-unterstützung) beschrieben.
+
 ## Weiterlesen
 
 - Kalibrierung der Bänder: [`knowledge/actuarial/crs_calibration.md`](knowledge/actuarial/crs_calibration.md)
