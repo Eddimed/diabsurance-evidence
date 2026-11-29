@@ -164,7 +164,7 @@ That does not map cleanly onto either term. Something can be **caused by diabete
 | Tafel 1. Ordnung | Sterbetafel 1. Ordnung | DAV-Tafel = 2. Ordnung + explizite Sicherheitszuschläge; HGB-Reservierung + Prämienkalkulation. Siehe `knowledge/actuarial/dav_mortality_tables.md` §"Derivation chain" |
 | Tafel 2. Ordnung | Sterbetafel 2. Ordnung | DAV-publizierte best-estimate-*leaning* Pivot-Tafel mit impliziten Margen aus Glättung/Extrapolation/Spätschadenkorrektur; Ausgangspunkt für 1. Ordnung **und** Solvency-II-Best-Estimate. Siehe `knowledge/actuarial/dav_mortality_tables.md` §"Derivation chain" |
 | WIA | Wet werk en inkomen naar arbeidsvermogen | Dutch state disability scheme |
-| ZZP | Zelfstandige Zonder Personeel | Dutch self-employed (no staff); reported plan for a mandatory AOV for the self-employed from 2027 `[unverified]` |
+| ZZP | Zelfstandige Zonder Personeel | Dutch self-employed (no staff); reported plan for a mandatory AOV for the self-employed, according to recent reports not before 2030 `[unverified]` |
 
 ---
 

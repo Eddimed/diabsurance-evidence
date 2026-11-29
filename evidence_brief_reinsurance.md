@@ -223,7 +223,7 @@ Specialist brokers are reported to underwrite T1D income protection case by case
 
 ### 4.3 Netherlands
 
-A mandatory private AOV (disability insurance) for the self-employed was announced for 2027 `[unverified — status of the legislation not rechecked]`. Roughly one million self-employed (ZZP) are said to be currently uninsured, a subset with diabetes; the size of that subset is not documented here.
+A mandatory AOV (disability insurance) for the self-employed is planned in the Netherlands; according to recent reports not before 2030 (KVK, https://www.kvk.nl/wetten-en-regels/de-verplichte-aov-voor-ondernemers-uitgelegd/; status not checked against the official legislative record) `[unverified]`. Roughly one million self-employed (ZZP) are said to be currently uninsured, a subset with diabetes; the size of that subset is not documented here.
 
 ---
 

@@ -9,7 +9,7 @@ International specialist-broker and specialist-insurer channels that underwrite 
 | **United Kingdom** | Specialist brokers placing case-by-case at major insurers | specialist brokers for life (Risikoleben) and for income protection (BU-equivalent) | Reported +100–200% loading where HbA1c consistently <7% and no complications (brief-derived; not independently sourced) |
 | **France** | Mature CGM/AID reimbursement + general life-market underwriting | (no specialist broker chain on file — not surveyed) | Not directly characterised in dossier |
 | **Sweden** | Gold-standard NDR data → general-life-market underwriting | (no specialist broker chain on file — not surveyed) | Not directly characterised |
-| **Netherlands** | Mandatory AOV (disability) for the self-employed, planned for 2027 | (not surveyed) | Not established |
+| **Netherlands** | Mandatory AOV (disability) for the self-employed, planned; according to recent reports not before 2030 | (not surveyed) | Not established |
 | **USA** | JDRF-affiliated specialty insurers; T1D-Exchange-adjacent channels | (specific names not on file — not surveyed) | Heterogeneous; modern post-CGM stance varies |
 
 ## Construction methodology
@@ -45,11 +45,11 @@ The pattern across markets where it has been characterised (UK in particular):
 - Adult T1D AID estimated 30–45% (2024); pediatric ~50–70%.
 - Specialist-broker / specialist-insurer channels not on file.
 
-### Netherlands — planned 2027 mandatory AOV
+### Netherlands — planned mandatory AOV
 
-**⚠ *Broodfonds* — what people do when underwriting excludes them.** A voluntary mutual-support fund among ZZP'ers paying ~3–6 months of income replacement, with **no medical examination — everyone is accepted**. It is not an AOV substitute (short spells only), and it is reported to be popular because AOV is hard to obtain with pre-existing conditions. It is relevant here as an indication that people unable to obtain private cover self-organise, and because after 2027 it may qualify as partial compliance. *(No source on file — [unverified]; a Dutch-side check is needed before relying on it.)*
+**⚠ *Broodfonds* — what people do when underwriting excludes them.** A voluntary mutual-support fund among ZZP'ers paying ~3–6 months of income replacement, with **no medical examination — everyone is accepted**. It is not an AOV substitute (short spells only), and it is reported to be popular because AOV is hard to obtain with pre-existing conditions. It is relevant here as an indication that people unable to obtain private cover self-organise, and because once the mandatory AOV applies it may qualify as partial compliance. *(No source on file — [unverified]; a Dutch-side check is needed before relying on it.)*
 
-- **Mandatory private AOV** (disability insurance) for self-employed (ZZP) coming in **2027**.
+- **Mandatory AOV** (disability insurance) for self-employed (ZZP) is planned; according to recent reports **not before 2030** (originally announced for 2027; KVK, https://www.kvk.nl/wetten-en-regels/de-verplichte-aov-voor-ondernemers-uitgelegd/; status not checked against the official legislative record) `[unverified]`.
 - ~1 million currently uninsured ZZP'ers [unverified]; the size of the diabetic subset is unknown.
 - One of the largest per-capita DIY-AID communities in Europe; adult AID estimated 20–30%.
 - A possible second market for CGM-based underwriting (`../../evidence_brief_reinsurance.md` §4.3).
@@ -84,7 +84,7 @@ The comparators suggest a specialist channel for well-controlled T1D operates in
 
 | Sub-source | Classification |
 |---|---|
-| Existing brief content (UK specialist brokers; NL 2027 AOV; France/Sweden context) | **Industry-channel** via the briefs |
+| Existing brief content (UK specialist brokers; NL planned AOV; France/Sweden context) | **Industry-channel** via the briefs |
 | Defaqto UK insurance ratings | **Industry-channel** — public but subscription-walled |
 | US JDRF-affiliated channels | **Industry-channel** — not surveyed |
 | Per-broker rate grids | **Proprietär** in most markets |
@@ -106,7 +106,7 @@ Public disability systems (Swedish *sjukersättning*, Danish *førtidspension*) 
 
 - **Defaqto UK ratings** for specialist T1D life / income-protection products — not surveyed.
 - **French and Swedish specialist channels** — not surveyed.
-- **NL 2027 AOV-Pflicht** transition mechanics and market response — open.
+- **NL AOV-Pflicht** (planned; start date uncertain) transition mechanics and market response — open.
 - **US JDRF-affiliated channels** + modern post-CGM underwriting practice — not surveyed.
 
 ## Consumed by
