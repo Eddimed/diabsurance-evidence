@@ -368,7 +368,7 @@ And within CGM users risk demonstrably still varies — Kim's suboptimal group c
 
 The nearest supporting evidence is **Cai 2025**: within HbA1c <7%, TITR <17% vs ≥55% gives all-cause mortality **HR 2.16 (1.34–3.48)**, while within HbA1c ≥7% the same contrast is **1.15, n.s.** Exactly the within-good-band discrimination required — **but T2D, and TITR rather than TBR**.
 
-**This makes the within-band re-analysis (`../../research_proposal_cgm_bu_gkv.md` §"Adjacent re-analysis") the load-bearing test of the whole proposition. A null result would remove the rationale for a variability-based axis.**
+**This makes the within-band re-analysis (`../../research_question_variability_reanalysis.md`) the load-bearing test of the whole proposition. A null result would remove the rationale for a variability-based axis.**
 
 ### 6.5 What is still not settled
 
