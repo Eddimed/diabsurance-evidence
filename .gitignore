@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+
+# Build artefacts produced by the Makefile (`make exec_brief_de.pdf`):
+# the .md is the source; PDF and typst intermediate are regenerated.
+exec_brief*.pdf
+exec_brief*.typ

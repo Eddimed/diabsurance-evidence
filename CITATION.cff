@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "CGM-based risk stratification of type 1 diabetes for life and disability insurance: evidence dossier (working draft)"
+version: "1.0"
+date-released: "2026-11-29"
+type: dataset
+authors:
+  - family-names: "Reinhold"
+    given-names: "Bernd"
+    name-suffix: "Dr."
+    affiliation: "Diabsurance"
+    email: "bernd.reinhold@diabsurance.de"
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/Eddimed/diabsurance-evidence"
+url: "https://github.com/Eddimed/diabsurance-evidence"
+keywords:
+  - type 1 diabetes
+  - continuous glucose monitoring
+  - life insurance
+  - disability insurance
+  - underwriting
+  - mortality
