@@ -8,7 +8,7 @@
 **Suitable lead**: a claims-data / health-services epidemiologist (Versorgungsforschung) as academic lead — the institutional FDZ applicant who holds the ethics vote and runs the analysis  
 **Other parties**: DRV Bund (pension-insurance data linkage); downstream users: DAV, BU insurers, G-BA; funders such as the federal research ministry / Horizon Europe  
 **Data sources**: FDZ Gesundheit (BfArM), DRV Forschungsdatenzentrum  
-**Cite as**: part of the evidence dossier (version 1.0), DOI [10.5281/zenodo.24664563](https://doi.org/10.5281/zenodo.24664563)  
+**Cite as**: part of the evidence dossier (version 1.0), DOI [10.5281/zenodo.24664563](https://doi.org/10.5281/zenodo.24664563) · Repository: <https://github.com/Eddimed/diabsurance-evidence>  
 
 ---
 
@@ -146,4 +146,4 @@ Claude (Anthropic, models of the Claude family, used through Claude Code, 2026) 
 
 ---
 
-*Contact: Dr. Bernd Reinhold — bernd.reinhold@diabsurance.de — diabsurance.de*
+*Contact: Dr. Bernd Reinhold — bernd.reinhold@diabsurance.de — diabsurance.de · Repository: https://github.com/Eddimed/diabsurance-evidence*
