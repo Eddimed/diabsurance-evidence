@@ -10,6 +10,7 @@
 **Geeignete Leitung**: ein/e Epidemiolog:in für Abrechnungsdaten / Versorgungsforschung als akademische Studienleitung – die antragstellende Person am FDZ, die das Ethikvotum hält und die Analyse durchführt  
 **Weitere Beteiligte**: DRV Bund (Verknüpfung der Rentendaten); nachgelagerte Nutzer: DAV, BU-Versicherer, G-BA; Förderer wie das Bundesforschungsministerium / Horizon Europe  
 **Datenquellen**: FDZ Gesundheit (BfArM), Forschungsdatenzentrum der DRV  
+**Zitieren**: Teil des Evidenzdossiers (Version 1.0), DOI [10.5281/zenodo.24664563](https://doi.org/10.5281/zenodo.24664563)  
 
 ---
 
