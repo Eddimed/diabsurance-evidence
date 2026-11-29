@@ -1,61 +1,61 @@
-# CGM-based risk stratification of type 1 diabetes for life and disability insurance — evidence dossier
+# CGM-basierte Risikostratifizierung bei Typ-1-Diabetes für Lebens- und Berufsunfähigkeitsversicherung — Evidenzdossier
 
-**English** · [Deutsch](README.de.md)
+[English](README.en.md) · **Deutsch**
 
-**Working draft v1.0, 2026-11-29. Not peer-reviewed.**
+**Arbeitsentwurf v1.0, 2026-11-29. Nicht peer-reviewed.**
 
-This repository collects the evidence behind one idea: for people with type 1 diabetes (T1D) who use a continuous glucose monitor (CGM) or an automated insulin delivery system (AID), better glycaemic control and fewer complications should be reflected in life-insurance (RLV) and occupational-disability (BU) premiums. The CGM Risk Score (CRS) is a proposed way to do that. The material is written for reinsurance and life/disability actuaries, DAV-affiliated reviewers and epidemiologists.
+Dieses Repository sammelt die Evidenz hinter einer Idee: Bei Menschen mit Typ-1-Diabetes (T1D), die ein kontinuierliches Glukosemonitoring (CGM) oder ein automatisiertes Insulindosierungssystem (AID) nutzen, sollten bessere glykämische Einstellung und weniger Komplikationen in den Prämien der Risikolebensversicherung (RLV) und der Berufsunfähigkeitsversicherung (BU) berücksichtigt werden. Der CGM-Risikoscore (CRS) ist ein Vorschlag, wie das gelingen könnte. Das Material richtet sich an Rückversicherungs- sowie Lebens- und BU-Aktuarinnen und -Aktuare, an Gutachter im Umfeld der DAV und an Epidemiologen.
 
-**Status.** The project that produced this work is paused because no insurer was willing to act as a partner. The material is published openly so that others can use it, check it, and build on it — ideally so that an insurer offers an improved BU product for people with diabetes. Today a diabetes BU product exists but is very expensive; the gap is better premium surcharges that reflect CGM and AID progress. The draft has been sent to the DDG working group Soziales for comment; no review has been completed.
+**Stand.** Das Projekt, aus dem diese Arbeit stammt, ruht, weil sich kein Versicherer als Partner fand. Das Material wird offen veröffentlicht, damit andere es nutzen, prüfen und darauf aufbauen können — im besten Fall, damit ein Versicherer ein verbessertes BU-Produkt für Menschen mit Diabetes anbietet. Heute gibt es ein BU-Produkt für Menschen mit Diabetes, es ist aber sehr teuer; die Lücke sind bessere Prämienzuschläge, die den Fortschritt bei CGM und AID abbilden. Der Entwurf wurde der DDG-Arbeitsgruppe Soziales zur Stellungnahme übergeben; eine Begutachtung ist nicht abgeschlossen.
 
-## Where to start
+## Einstieg
 
-| File | What it is |
+| Datei | Inhalt |
 |---|---|
-| [`evidence_brief_mortality.md`](evidence_brief_mortality.md) | Lead document: T1D mortality evidence (Kim 2026, Wei 2025, DCCT/EDIC) and what it implies for life-insurance pricing |
-| [`evidence_brief_reinsurance.md`](evidence_brief_reinsurance.md) | The same for occupational disability (BU) |
-| [`exec_brief_de.md`](exec_brief_de.md) | German short summary |
-| [`research_proposal_cgm_bu_gkv.md`](research_proposal_cgm_bu_gkv.md) / [`_de`](research_proposal_cgm_bu_gkv_de.md) | Open proposal for a retrospective cohort study (German claims data and pension-insurance data), a small DPV registry study, and a re-analysis question for the Kim cohort |
-| [`knowledge/actuarial/hr_to_premium_bridge.md`](knowledge/actuarial/hr_to_premium_bridge.md) | From a hazard ratio to a premium: the chain of assumptions (A1–A7) |
-| [`knowledge/actuarial/crs_calibration.md`](knowledge/actuarial/crs_calibration.md) | The CRS band calibration |
-| [`evidence/verification_log.md`](evidence/verification_log.md) | What was verified against full text, what was corrected, what is still open |
-| [`glossary.md`](glossary.md) | Abbreviations (clinical, epidemiological, actuarial, regulatory) |
-| [`knowledge/ARCHITECTURE.md`](knowledge/ARCHITECTURE.md) | How `evidence/` and `knowledge/` relate |
+| [`evidence_brief_mortality.md`](evidence_brief_mortality.md) | Leitdokument (englisch): T1D-Mortalitätsevidenz (Kim 2026, Wei 2025, DCCT/EDIC) und was sie für die Preisbildung in der Lebensversicherung bedeutet |
+| [`evidence_brief_reinsurance.md`](evidence_brief_reinsurance.md) | Dasselbe für die Berufsunfähigkeit (BU), englisch |
+| [`exec_brief_de.md`](exec_brief_de.md) | Deutsche Kurzfassung |
+| [`research_proposal_cgm_bu_gkv_de.md`](research_proposal_cgm_bu_gkv_de.md) / [englisch](research_proposal_cgm_bu_gkv.md) | Offener Antrag für eine retrospektive Kohortenstudie (deutsche Abrechnungsdaten und Daten der Rentenversicherung), eine kleine DPV-Registerstudie und eine Re-Analysefrage an die Kim-Kohorte |
+| [`knowledge/actuarial/hr_to_premium_bridge.md`](knowledge/actuarial/hr_to_premium_bridge.md) | Vom Hazard Ratio zur Prämie: die Kette der Annahmen (A1–A7) |
+| [`knowledge/actuarial/crs_calibration.md`](knowledge/actuarial/crs_calibration.md) | Die Kalibrierung der CRS-Bänder |
+| [`evidence/verification_log.md`](evidence/verification_log.md) | Was gegen den Volltext geprüft, was korrigiert wurde und was noch offen ist |
+| [`glossary.md`](glossary.md) | Abkürzungen (klinisch, epidemiologisch, aktuariell, regulatorisch) |
+| [`knowledge/ARCHITECTURE.md`](knowledge/ARCHITECTURE.md) | Wie `evidence/` und `knowledge/` zusammenhängen |
 
-`evidence/` holds one memo per source paper; `knowledge/` groups them by topic (mortality, invalidity, actuarial, regulatory); `plots/` and `scripts/` regenerate the figures (`pip install -r requirements.txt`, then `python plots/<script>.py`).
+`evidence/` enthält je Quellenarbeit ein Memo; `knowledge/` ordnet sie nach Themen (Mortalität, Invalidität, Aktuarielles, Regulatorisches); `plots/` und `scripts/` erzeugen die Abbildungen neu (`pip install -r requirements.txt`, dann `python plots/<Skript>.py`). Die Dokumente sind überwiegend auf Englisch verfasst.
 
-## Read this before citing a number
+## Vor dem Zitieren einer Zahl lesen
 
-- **Four scopes are not the same population.** The mortality evidence is T1D-specific; the Allianz diabetes tariff covers all diabetes types and is priced on HbA1c; the CRS gate is "anyone with diabetes who uses a CGM". Do not generalise a T1D finding to diabetes broadly.
-- **"General population" is not an insurer's "standard class".** An insurer's standard class is insured lives (individually underwritten life cover prices off the non-smoker table). Re-based onto DAV 2008 T, the parity results land at roughly 1.03–2.10×, not at standard. Details: `knowledge/actuarial/hr_to_premium_bridge.md` §2.1.
-- **CGM effects are observational and short.** The headline Kim 2026 cohort compares CGM users with non-users (not with the general population), has a median follow-up of 1.6 years, and is Korean. No long-term CGM-to-mortality or CGM-to-disability data exist; `evidence/study_durations.md` says what each follow-up window can detect.
-- **Sources are marked.** "Verified" means full text was read against the memo; `[requires verification]` or `[unverified]` means it was not. The log is in `evidence/verification_log.md`.
-- **Known open items in this draft:** the Allianz comparison rests on four matched quote pairs from one tool on one day (HbA1c band not recorded); the surcharge levels quoted for BU are commonly cited but have no published source here; the Allianz tariff mechanism is described from the product page, the policy conditions were not checked; legal readings (DSGVO, §213 VVG, §20 AGG) are the author's and unverified by a lawyer; the illustrative 2026 CGM-subgroup value in `evidence_brief_mortality.md` §4.5 is arithmetic, not an observation, and its main uncertainties (transfer of the Korean aHR to Germany; possible double counting of CGM effects in the inputs) are open.
+- **Vier Geltungsbereiche sind nicht dieselbe Population.** Die Mortalitätsevidenz betrifft ausschließlich T1D; der Allianz-Diabetikertarif gilt für alle Diabetesformen und wird über den HbA1c bepreist; das CRS-Kriterium lautet „Menschen mit Diabetes, die ein CGM nutzen“. Ein T1D-Befund darf nicht auf Diabetes allgemein übertragen werden.
+- **„Allgemeinbevölkerung“ ist nicht die „Standardklasse“ eines Versicherers.** Die Standardklasse eines Versicherers sind versicherte Leben (individuell geprüfte Todesfallleistungen werden aus der Nichtrauchertafel bepreist). Auf die DAV 2008 T umgerechnet liegen die Paritätsergebnisse bei etwa 1,03–2,10 und nicht bei Standard. Einzelheiten: `knowledge/actuarial/hr_to_premium_bridge.md` §2.1.
+- **CGM-Effekte sind beobachtend und kurz.** Die zentrale Kim-2026-Kohorte vergleicht CGM-Nutzer mit Nicht-Nutzern (nicht mit der Allgemeinbevölkerung), hat eine mediane Nachbeobachtung von 1,6 Jahren und ist koreanisch. Langzeitdaten zu CGM und Mortalität oder zu CGM und Berufsunfähigkeit gibt es nicht; `evidence/study_durations.md` beschreibt, was jedes Nachbeobachtungsfenster erkennen kann.
+- **Quellen sind gekennzeichnet.** „Verified“ heißt, dass der Volltext gegen das Memo gelesen wurde; `[requires verification]` oder `[unverified]` heißt, dass das nicht geschehen ist. Das Protokoll steht in `evidence/verification_log.md`.
+- **Bekannte offene Punkte in diesem Entwurf:** Der Allianz-Vergleich beruht auf vier gematchten Angebotspaaren aus einem Tool an einem Tag (das HbA1c-Band wurde nicht erfasst); die für BU genannten Zuschlagshöhen sind gängige Angaben aus der Praxis ohne veröffentlichte Quelle; der Tarifmechanismus der Allianz ist anhand der Produktseite beschrieben, die Versicherungsbedingungen wurden nicht geprüft; rechtliche Einschätzungen (DSGVO, §213 VVG, §20 AGG) sind die des Autors und nicht juristisch geprüft; der illustrative CGM-Subgruppenwert für 2026 in `evidence_brief_mortality.md` §4.5 ist Rechnung und keine Beobachtung, und seine Hauptunsicherheiten (Übertragung des koreanischen aHR auf Deutschland; mögliche Doppelzählung von CGM-Effekten in den Eingangswerten) sind offen.
 
-## Conflict of interest
+## Interessenkonflikt
 
-The author is an insurance broker (§34d GewO) and lives with T1D. The CRS concept was developed with a commercial aim, and the author keeps a professional interest in better BU cover for people with diabetes.
+Der Autor ist Versicherungsmakler (§34d GewO) und lebt mit T1D. Das CRS-Konzept wurde mit kommerzieller Absicht entwickelt, und der Autor hat weiterhin ein berufliches Interesse an besserem BU-Schutz für Menschen mit Diabetes.
 
-## Funding
+## Förderung
 
-The work was funded under the German Federal Ministry for Economic Affairs' programme *Innovationsprogramm für Geschäftsmodelle und Pionierlösungen (IGP)* (project "Berufsunfähigkeitsversicherung für gut eingestellte DiabetikerInnen", grant number (FKZ) 16GM404501). The funder is not responsible for the content.
+Die Arbeit wurde im Rahmen des Programms *Innovationsprogramm für Geschäftsmodelle und Pionierlösungen (IGP)* des Bundesministeriums für Wirtschaft gefördert (Vorhaben „Berufsunfähigkeitsversicherung für gut eingestellte DiabetikerInnen“, Förderkennzeichen (FKZ) 16GM404501). Der Fördergeber ist für den Inhalt nicht verantwortlich.
 
-## AI assistance
+## KI-Unterstützung
 
-Large parts of the memos and briefs were drafted with AI assistance (Claude, Anthropic) and checked by the author. The verification status of each source is recorded per source in `evidence/verification_log.md`; items without a "verified" mark should be treated as unchecked.
+Große Teile der Memos und Briefs wurden mit KI-Unterstützung (Claude, Anthropic) erstellt und vom Autor geprüft. Der Prüfstatus jeder Quelle ist je Quelle in `evidence/verification_log.md` festgehalten; Einträge ohne „verified“-Kennzeichnung sind als ungeprüft zu behandeln.
 
-## Licence
+## Lizenz
 
-Texts, tables and figures: **CC BY 4.0**. Scripts and build files: **MIT**. Copyright (c) 2026 Dr. Bernd Reinhold. Third-party material is not covered. See [`LICENSE.md`](LICENSE.md) and [`LICENSES/`](LICENSES/).
+Texte, Tabellen und Abbildungen: **CC BY 4.0**. Skripte und Build-Dateien: **MIT**. Copyright (c) 2026 Dr. Bernd Reinhold. Material Dritter ist nicht erfasst. Siehe [`LICENSE.md`](LICENSE.md) und [`LICENSES/`](LICENSES/).
 
-## Cite
+## Zitieren
 
-Reinhold B (2026). *CGM-based risk stratification of type 1 diabetes for life and disability insurance: evidence dossier (working draft v1.0).* Diabsurance. <https://github.com/Eddimed/diabsurance-evidence> (a DOI will follow once the repository is deposited). Machine-readable: [`CITATION.cff`](CITATION.cff).
+Reinhold B (2026). *CGM-based risk stratification of type 1 diabetes for life and disability insurance: evidence dossier (working draft v1.0).* Diabsurance. <https://github.com/Eddimed/diabsurance-evidence> (ein DOI folgt nach der Hinterlegung des Repositories). Maschinenlesbar: [`CITATION.cff`](CITATION.cff).
 
-## Contributing
+## Mitwirken
 
-This repository is a citable snapshot, not an actively maintained project. Release v1.0 is tagged so that it can be cited (a DOI will follow); changes after that are made as new, tagged versions. Issues are open for corrections, new sources and counter-evidence. Because the project is paused, replies may take time, and there is no backlog or contribution guide yet; these will be added if someone wants to build on the material.
+Dieses Repository ist ein zitierbarer Stand und kein aktiv gepflegtes Projekt. Das Release v1.0 wird getaggt, damit es zitiert werden kann (ein DOI folgt); spätere Änderungen erscheinen als neue, getaggte Versionen. Issues sind offen für Korrekturen, neue Quellen und Gegenevidenz. Da das Projekt ruht, können Antworten dauern, und es gibt noch kein Backlog und keinen Beitragsleitfaden; beides wird ergänzt, falls jemand auf dem Material aufbauen möchte.
 
-## Contact
+## Kontakt
 
 Dr. Bernd Reinhold — bernd.reinhold@diabsurance.de.
