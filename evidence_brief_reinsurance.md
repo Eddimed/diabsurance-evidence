@@ -31,7 +31,7 @@ For people with T1D, access to private BU cover in Germany is restricted:
 
 - **Premium surcharges and risk loadings** are applied by BU insurers; no published source for typical sizes was located (surcharges of 150–200% are commonly quoted in practice, `[unverified]` here; this is practice experience of the author and could be investigated more systematically)
 - **Outright rejection** is common according to the author's practice experience, particularly for T1D diagnosed in childhood or with any complications `[unverified]`; this could also be investigated more systematically
-- A diabetes-specific BU product exists (myLife Diabetes-BU, ~2019) but is reported to be very expensive; the open question is surcharges that reflect CGM/AID progress
+- A diabetes-specific BU product exists (myLife Diabetes-BU, available since April 2020 according to Stiftung Warentest) but is reported to be very expensive; the open question is surcharges that reflect CGM/AID progress
 - An estimated **~340,000 adults with T1D** in Germany plus ~37,000 children and adolescents (DDG Gesundheitsbericht 2025), of whom a substantial working-age majority is potentially insurable
 
 ### 1.2 The legal basis and its limits
@@ -215,7 +215,7 @@ HbA1c alone is insufficient as the sole underwriting input — it is a 3-month a
 
 ### 4.1 Germany — myLife Diabetes-BU
 
-A diabetes-specific BU product (myLife Diabetes-BU, ~2019) exists in Germany. According to the insurer's product information it accepts applicants with HbA1c 4.5–7.5% and no complications; it is reported to be very expensive, and SCOR is named as its reinsurer on the product page. The product's terms, pricing basis and claims experience were not checked and are not public. Its existence shows that cover for well-controlled T1D is offered; it says nothing here about how the surcharge was derived or whether CGM/AID data could refine it.
+A diabetes-specific BU product (myLife Diabetes-BU) exists in Germany; according to Stiftung Warentest (test.de, 3 June 2021) it has been available since April 2020 as an online tariff for non-smokers aged 18 to 50 with type 1 diabetes. According to the insurer's product information it accepts applicants with HbA1c 4.5–7.5% and no complications; it is reported to be very expensive, and SCOR is named as its reinsurer on the product page. The product's terms, pricing basis and claims experience were not checked and are not public. Its existence shows that cover for well-controlled T1D is offered; it says nothing here about how the surcharge was derived or whether CGM/AID data could refine it.
 
 ### 4.2 United Kingdom
 
