@@ -36,7 +36,7 @@ The author is an insurance broker (§34d GewO) and has T1D himself. He developed
 
 ## Funding
 
-The work was funded under the German Federal Ministry for Economic Affairs' programme *Innovationsprogramm für Geschäftsmodelle und Pionierlösungen (IGP)* [wording and reference number (FKZ) to be taken from the grant notice before release]. The funder is not responsible for the content.
+The work was funded under the German Federal Ministry for Economic Affairs' programme *Innovationsprogramm für Geschäftsmodelle und Pionierlösungen (IGP)* (project "Berufsunfähigkeitsversicherung für gut eingestellte DiabetikerInnen", grant number (FKZ) 16GM404501). The funder is not responsible for the content.
 
 ## AI assistance
 
