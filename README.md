@@ -15,7 +15,8 @@ Dieses Repository sammelt die Evidenz hinter einer Idee: Bei Menschen mit Typ-1-
 | [`evidence_brief_mortality.md`](evidence_brief_mortality.md) | Leitdokument (englisch): T1D-Mortalitätsevidenz (Kim 2026, Wei 2025, DCCT/EDIC) und was sie für die Preisbildung in der Lebensversicherung bedeutet |
 | [`evidence_brief_reinsurance.md`](evidence_brief_reinsurance.md) | Dasselbe für die Berufsunfähigkeit (BU), englisch |
 | [`exec_brief_de.md`](exec_brief_de.md) | Deutsche Kurzfassung |
-| [`research_proposal_cgm_bu_gkv_de.md`](research_proposal_cgm_bu_gkv_de.md) / [englisch](research_proposal_cgm_bu_gkv.md) | Offener Forschungsvorschlag für eine retrospektive Kohortenstudie (deutsche Abrechnungsdaten und Daten der Rentenversicherung), eine kleine DPV-Registerstudie und eine Re-Analysefrage an die Kim-Kohorte |
+| [`research_proposal_cgm_bu_gkv_de.md`](research_proposal_cgm_bu_gkv_de.md) / [englisch](research_proposal_cgm_bu_gkv.md) | Offener Forschungsvorschlag für eine retrospektive Kohortenstudie (deutsche Abrechnungsdaten und Daten der Rentenversicherung), und eine kleine DPV-Registerstudie |
+| [`research_question_variability_reanalysis_de.md`](research_question_variability_reanalysis_de.md) / [englisch](research_question_variability_reanalysis.md) | Offene Re-Analysefrage an die Kim-Kohorte: Sagt glykämische Variabilität Ergebnisse innerhalb guter mittlerer Einstellung voraus? |
 | [`knowledge/actuarial/hr_to_premium_bridge.md`](knowledge/actuarial/hr_to_premium_bridge.md) | Vom Hazard Ratio zur Prämie: die Kette der Annahmen (A1–A7) |
 | [`knowledge/actuarial/crs_calibration.md`](knowledge/actuarial/crs_calibration.md) | Die Kalibrierung der CRS-Bänder |
 | [`evidence/verification_log.md`](evidence/verification_log.md) | Was gegen den Volltext geprüft, was korrigiert wurde und was noch offen ist |

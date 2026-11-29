@@ -15,7 +15,8 @@ This repository collects the evidence behind one idea: for people with type 1 di
 | [`evidence_brief_mortality.md`](evidence_brief_mortality.md) | Lead document: T1D mortality evidence (Kim 2026, Wei 2025, DCCT/EDIC) and what it implies for life-insurance pricing |
 | [`evidence_brief_reinsurance.md`](evidence_brief_reinsurance.md) | The same for occupational disability (BU) |
 | [`exec_brief_de.md`](exec_brief_de.md) | German short summary |
-| [`research_proposal_cgm_bu_gkv.md`](research_proposal_cgm_bu_gkv.md) / [`_de`](research_proposal_cgm_bu_gkv_de.md) | Open proposal for a retrospective cohort study (German claims data and pension-insurance data), a small DPV registry study, and a re-analysis question for the Kim cohort |
+| [`research_proposal_cgm_bu_gkv.md`](research_proposal_cgm_bu_gkv.md) / [`_de`](research_proposal_cgm_bu_gkv_de.md) | Open proposal for a retrospective cohort study (German claims data and pension-insurance data), and a small DPV registry study |
+| [`research_question_variability_reanalysis.md`](research_question_variability_reanalysis.md) / [`_de`](research_question_variability_reanalysis_de.md) | Open re-analysis question for the Kim cohort: does glycaemic variability predict outcomes within good mean control? |
 | [`knowledge/actuarial/hr_to_premium_bridge.md`](knowledge/actuarial/hr_to_premium_bridge.md) | From a hazard ratio to a premium: the chain of assumptions (A1–A7) |
 | [`knowledge/actuarial/crs_calibration.md`](knowledge/actuarial/crs_calibration.md) | The CRS band calibration |
 | [`evidence/verification_log.md`](evidence/verification_log.md) | What was verified against full text, what was corrected, what is still open |
