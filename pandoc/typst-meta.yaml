@@ -1,0 +1,13 @@
+# Pandoc metadata for the typst PDF render of exec_brief_de.md
+# (consumed by `make exec_brief_de.pdf`).
+#
+# Pandoc's typst writer reads these keys and propagates them into the
+# generated typst preamble's #show: doc => conf(...) call. Inline -V /
+# -M flags don't reliably set nested values (margin is a dict), so a
+# YAML metadata file is the simplest path.
+
+margin:
+  x: 2cm
+  y: 2cm
+papersize: a4
+mainfont: Libertinus Serif
