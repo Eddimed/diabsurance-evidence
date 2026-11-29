@@ -3,7 +3,7 @@
 # Offene Forschungsfrage: Sagt glykämische Variabilität Ergebnisse innerhalb guter mittlerer Einstellung voraus?
 
 **Vorgeschlagen von**: Dr. Bernd Reinhold (Diabsurance), diabsurance.de – offen für jede Forschungsgruppe oder jeden Datenhalter; an den Vorschlag ist keine Zusammenarbeit geknüpft  
-**Stand**: Arbeitsstand v1.0, 2026-11-29. Das Projekt zum CGM-Risikoscore (CRS), aus dem die Frage stammt, ruht (kein Versicherer als Partner); die Frage wird veröffentlicht für alle, die sie an einem geeigneten Datensatz stellen können.  
+**Stand**: Arbeitsstand v1.0, 2026-11-29. Das Projekt zum [CGM-Risikoscore (CRS)](crs_overview_de.md), aus dem die Frage stammt, ruht (kein Versicherer als Partner); die Frage wird veröffentlicht für alle, die sie an einem geeigneten Datensatz stellen können.  
 **Art**: Re-Analyse einer bestehenden Kohorte, keine neue Studie  
 **Ergänzt**: [`research_proposal_cgm_bu_gkv_de.md`](research_proposal_cgm_bu_gkv_de.md) (Kohortenstudie mit Abrechnungsdaten); diese Frage hängt nicht davon ab und kann für sich aufgegriffen werden. Englische Fassung: [`research_question_variability_reanalysis.md`](research_question_variability_reanalysis.md).
 
@@ -11,7 +11,7 @@
 
 ## Hintergrund und Design
 
-> **Dies ist der tragende Test der These zum CGM Risk Score, kein angrenzendes Nice-to-have (überarbeitet 2026-08).**
+> **Dies ist der tragende Test der These zum CGM-Risikoscore, kein angrenzendes Nice-to-have (überarbeitet 2026-08).**
 >
 > Drei getrennte Argumente für den CRS wurden im August 2026 gegen die Evidenz geprüft und hielten nicht in der Stärke, in der sie zunächst formuliert waren: dass die Dauerachse für das akute Risiko invertiert ist (zutreffend, aber die Dauer bewegt die DKA um ~1,25× gegenüber 6,9× beim HbA1c); dass kontinuierliche Messung die jährliche schlägt (wenig wert für ein Produkt mit garantierter Prämie und gedeckeltem Anpassungskorridor, wie auf der Produktseite des Allianz-Tarifs beschrieben); und dass der HbA1c für Hypoglykämien blind ist (weitgehend durch die CGM-Verbreitung selbst behoben – das IQWiG bewertet CGM als HbA1c-verbessernd *ohne* Zunahme schwerer Hypoglykämien, sodass auch ein reiner HbA1c-Tarif davon profitiert).
 >

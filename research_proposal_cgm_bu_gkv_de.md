@@ -1,4 +1,4 @@
-<!-- Deutsche Arbeitsübersetzung von research_proposal_cgm_bu_gkv.md (Stand 2026-11-12). Maßgeblich bleibt das englische Original; bei Änderungen dort ist diese Fassung nachzuziehen. -->
+<!-- Deutsche Arbeitsübersetzung von research_proposal_cgm_bu_gkv.md (Stand 2026-11-29). Maßgeblich bleibt das englische Original; bei Änderungen dort ist diese Fassung nachzuziehen. -->
 
 # Forschungsvorschlag
 
@@ -6,7 +6,7 @@
 ## Eine retrospektive Kohortenstudie mit deutschen Abrechnungsdaten
 
 **Vorgeschlagen von**: Dr. Bernd Reinhold (Diabsurance), diabsurance.de – **offen für jede Forschungsgruppe**, die ihn aufgreifen möchte; an den Vorschlag ist keine Zusammenarbeit geknüpft  
-**Stand**: Arbeitsstand v1.0, 2026-11-29. Das Projekt zum CGM Risk Score (CRS), aus dem die Frage stammt, ruht (kein Versicherer als Partner); der Vorschlag wird zur Nutzung durch andere veröffentlicht.  
+**Stand**: Arbeitsstand v1.0, 2026-11-29. Das Projekt zum [CGM-Risikoscore (CRS)](crs_overview_de.md), aus dem die Frage stammt, ruht (kein Versicherer als Partner); der Vorschlag wird zur Nutzung durch andere veröffentlicht.  
 **Geeignete Leitung**: ein/e Epidemiolog:in für Abrechnungsdaten / Versorgungsforschung als akademische Studienleitung – die antragstellende Person am FDZ, die das Ethikvotum hält und die Analyse durchführt  
 **Weitere Beteiligte**: DRV Bund (Verknüpfung der Rentendaten); nachgelagerte Nutzer: DAV, BU-Versicherer, G-BA; Förderer wie das Bundesforschungsministerium / Horizon Europe  
 **Datenquellen**: FDZ Gesundheit (BfArM), Forschungsdatenzentrum der DRV  
