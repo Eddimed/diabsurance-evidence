@@ -304,20 +304,20 @@ def fig_trajectory(output_dir: str, *, show: bool = False) -> None:
                "AID uptake trajectory, T1D adults", y_max=50)
 
     # Milestone labels at top of CGM panel
-    ax1.text(2014.05, 100, "Libre EU launch\n(Abbott)", fontsize=7,
+    ax1.text(2014.05, 104.5, "Libre EU launch\n(Abbott)", fontsize=7,
              color="#444", style="italic", va="top")
-    ax1.text(2016.05, 100, "G-BA Beschluss 2623\n+ Medtronic 670G FDA", fontsize=7,
+    ax1.text(2016.05, 104.5, "G-BA Beschluss 2623\n+ Medtronic 670G FDA", fontsize=7,
              color="#444", style="italic", va="top")
-    ax1.text(2023.05, 100, "HMV PG 30\n+ NICE TA943", fontsize=7,
+    ax1.text(2023.05, 104.5, "HMV PG 30\n+ NICE TA943", fontsize=7,
              color="#444", style="italic", va="top")
 
     # Annotations on highlights
     ax1.annotate("UK: 4% (2017) -> 95% (2024)\n(best estimates; see source files)",
-                 xy=(2024, 95), xytext=(2018.5, 75),
+                 xy=(2024, 95), xytext=(2016.4, 83),
                  fontsize=9, color="#c43f3f",
                  arrowprops=dict(arrowstyle="->", color="#c43f3f", lw=0.7))
-    ax1.annotate("Korea reimbursement-\nwithout-uptake\n(NHIS 2019-22: 10.7% continuous use)",
-                 xy=(2024, 11), xytext=(2018, 23),
+    ax1.annotate("Korea: reimbursed,\nbut low uptake\n(NHIS 2019-22:\n10.7% continuous)",
+                 xy=(2024, 11), xytext=(2022.3, 15), va="bottom",
                  fontsize=8, color="#555",
                  arrowprops=dict(arrowstyle="->", color="#555", lw=0.6))
     ax1.annotate("DPV anchor:\n3% pediatric (2006)",
@@ -335,10 +335,8 @@ def fig_trajectory(output_dir: str, *, show: bool = False) -> None:
                  xy=(2024, 23), xytext=(2017.5, 32),
                  fontsize=9, color="#1f4e8c",
                  arrowprops=dict(arrowstyle="->", color="#1f4e8c", lw=0.7))
-    ax2.annotate("KR: 0.4% SAP or AID (NHIS 2019-22)",
-                 xy=(2024, 0.4), xytext=(2020, 6),
-                 fontsize=8, color="#555",
-                 arrowprops=dict(arrowstyle="->", color="#555", lw=0.6))
+    ax2.text(2010.3, 13, "South Korea (grey, dotted): 0.4% AID\n(NHIS 2019-22); no later register data,\nheld flat",
+             fontsize=8, color="#555")
     ax2.text(2010.5, 2, "AID essentially nonexistent\nbefore 2016 (only DIY pioneers)",
              fontsize=7, color="#777", style="italic")
 
@@ -497,11 +495,11 @@ def fig_trajectory_absolute(output_dir: str, *, show: bool = False) -> None:
                         y_min=0.05, y_max=2000)
 
     # Milestone labels
-    ax1.text(2014.05, 2500, "Libre EU launch", fontsize=7,
+    ax1.text(2014.05, 2900, "Libre EU launch", fontsize=7,
              color="#444", style="italic", va="top")
-    ax1.text(2016.05, 2500, "G-BA Beschluss 2623\n+ Medtronic 670G FDA", fontsize=7,
+    ax1.text(2016.05, 2900, "G-BA Beschluss 2623\n+ Medtronic 670G FDA", fontsize=7,
              color="#444", style="italic", va="top")
-    ax1.text(2023.05, 2500, "HMV PG 30\n+ NICE TA943", fontsize=7,
+    ax1.text(2023.05, 2900, "HMV PG 30\n+ NICE TA943", fontsize=7,
              color="#444", style="italic", va="top")
     ax2.text(2016.05, 1500, "670G FDA approval", fontsize=7,
              color="#444", style="italic", va="top")
@@ -510,20 +508,20 @@ def fig_trajectory_absolute(output_dir: str, *, show: bool = False) -> None:
 
     # Highlights
     ax1.annotate("USA: 1.4M T1D adults on CGM (2024)\n— largest absolute base globally",
-                 xy=(2024, 1386), xytext=(2014.5, 1700),
+                 xy=(2024, 1386), xytext=(2010.3, 600),
                  fontsize=8, color="#3f8f3f",
                  arrowprops=dict(arrowstyle="->", color="#3f8f3f", lw=0.7))
     ax1.annotate("DE: ~272k (2024)",
-                 xy=(2024, 272), xytext=(2017, 100),
+                 xy=(2024, 272), xytext=(2020.6, 600),
                  fontsize=8, color="#1f4e8c",
                  arrowprops=dict(arrowstyle="->", color="#1f4e8c", lw=0.6))
     ax1.annotate("KR: ~6.3k (11% of ~57k)\n(low absolute despite NHIS 2019)",
-                 xy=(2024, 7.4), xytext=(2018, 1.3),
+                 xy=(2024, 6.3), xytext=(2019.8, 0.62),
                  fontsize=7, color="#555",
                  arrowprops=dict(arrowstyle="->", color="#555", lw=0.5))
 
     ax2.annotate("USA: ~630k AID users (2024)",
-                 xy=(2024, 630), xytext=(2014.5, 800),
+                 xy=(2024, 630), xytext=(2017.2, 550),
                  fontsize=8, color="#3f8f3f",
                  arrowprops=dict(arrowstyle="->", color="#3f8f3f", lw=0.7))
     ax2.annotate("DE: ~78k (2024)",
@@ -531,10 +529,10 @@ def fig_trajectory_absolute(output_dir: str, *, show: bool = False) -> None:
                  fontsize=8, color="#1f4e8c",
                  arrowprops=dict(arrowstyle="->", color="#1f4e8c", lw=0.6))
     ax2.annotate("KR: ~0.2k AID users",
-                 xy=(2024, 0.4), xytext=(2018.5, 0.08),
+                 xy=(2024, 0.23), xytext=(2021.6, 0.5),
                  fontsize=7, color="#555",
                  arrowprops=dict(arrowstyle="->", color="#555", lw=0.5))
-    ax2.text(2010.5, 0.07, "AID essentially nonexistent before 2016",
+    ax2.text(2010.5, 0.12, "AID essentially nonexistent before 2016",
              fontsize=7, color="#777", style="italic")
 
     ax2.set_xlabel("Year")

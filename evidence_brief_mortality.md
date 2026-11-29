@@ -529,7 +529,7 @@ UK life insurers are understood to underwrite T1D term life case-by-case using H
 
 ### 6.4 Korea — the reimbursement-without-uptake counter-example
 
-Korea has had nationally reimbursed CGM since 2019 yet only **10.7% of T1D adults use CGM continuously** (Kim DMJ 2025; n=56,908). Use of SAP or AID is **0.4%** (241 of 56,908; NHIS 2019–22, Kim DMJ 2025). The age and income gradients are sharper than anywhere else: <19y CGM 37.0% vs. ≥60y 3.9%; high-income 42.5% vs. low-income 22.5%.
+Korea has had nationally reimbursed CGM since 2019 yet only **10.7% of T1D adults use CGM continuously** (Kim DMJ 2025; n=56,908). AID use is **0.4%** (NHIS 2019–22, Kim DMJ 2025; the source counts sensor-augmented pump and AID together). The age and income gradients are sharper than anywhere else: <19y CGM 37.0% vs. ≥60y 3.9%; high-income 42.5% vs. low-income 22.5%.
 
 **Implication**: Reimbursement is necessary but not sufficient for high CGM/AID uptake — cultural, age, and equity factors matter. Germany's 80%+ CGM uptake followed the 2016 G-BA Beschluss (the DPV authors name both device approvals and statutory coverage as drivers). A CGM-data-based approach is only practicable where uptake is high (here: DE, UK, FR, SE, NL, AU). See `evidence/cgm_uptake_global.md` and `evidence/aid_uptake_global.md` for full country-by-country data.
 
