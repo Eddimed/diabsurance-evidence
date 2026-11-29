@@ -113,7 +113,7 @@ The FDZ Gesundheit application portal opened in October 2025, consolidating GKV 
 
 ### Significance
 
-This study would provide the first German evidence linking CGM-based diabetes management to occupational disability incidence — filling a gap that currently prevents actuarially justified, individualised BU underwriting for T1D. Results would be relevant to the DAV (Deutsche Aktuarvereinigung), BU insurers, the G-BA (DMP design), and research funders (the federal research ministry, Horizon Europe).
+This study would provide the first German evidence linking CGM-based diabetes management to occupational disability incidence. Such a publication would foster actuarially justified, individualised BU underwriting for T1D on better terms. Results would be relevant to the DAV (Deutsche Aktuarvereinigung), BU insurers, the G-BA (DMP design), and research funders (the federal research ministry, Horizon Europe).
 
 **Target journals**: *Diabetologia*, *Diabetes Care*, *European Journal of Health Economics*; for the actuarial-translation output additionally *European Actuarial Journal* / *Blätter der DGVFM*
 

@@ -115,7 +115,7 @@ Das Antragsportal des FDZ Gesundheit wurde im Oktober 2025 eröffnet und bündel
 
 ### Bedeutung
 
-Diese Studie würde die erste deutsche Evidenz liefern, die CGM-basiertes Diabetesmanagement mit der Inzidenz von Berufsunfähigkeit verknüpft – und damit eine Lücke füllen, die derzeit eine aktuariell begründete, individualisierte BU-Risikoprüfung für T1D verhindert. Die Ergebnisse wären relevant für die DAV (Deutsche Aktuarvereinigung), BU-Versicherer, den G-BA (DMP-Gestaltung) und Forschungsförderer (Bundesforschungsministerium, Horizon Europe).
+Diese Studie würde die erste deutsche Evidenz liefern, die CGM-basiertes Diabetesmanagement mit der Inzidenz von Berufsunfähigkeit verknüpft. Eine derartige Veröffentlichung würde eine aktuariell begründete, individualisierte BU-Risikoprüfung für T1D zu besseren Konditionen befördern. Die Ergebnisse wären relevant für die DAV (Deutsche Aktuarvereinigung), BU-Versicherer, den G-BA (DMP-Gestaltung) und Forschungsförderer (Bundesforschungsministerium, Horizon Europe).
 
 **Zieljournale**: *Diabetologia*, *Diabetes Care*, *European Journal of Health Economics*; für den aktuariellen Übersetzungs-Output zusätzlich *European Actuarial Journal* / *Blätter der DGVFM*
 
