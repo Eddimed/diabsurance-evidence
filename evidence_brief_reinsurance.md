@@ -15,7 +15,7 @@ The evidence shows that occupational disability risk in diabetes varies by a fac
 
 ⚠ **Be precise about how near.** On Ervasti's own figures the comorbidity-free diabetic runs at **9.5 vs 5.8** per 1,000 person-years, i.e. **≈1.64× the diabetes-free population**, and Ervasti's fully-adjusted HR of **1.63** — after adjusting for comorbidity — confirms the residual is not explained away. Both figures come from the same Ervasti cohort (a mainly T2D Swedish register without glycemic data), so they are two views of one dataset, not independent confirmation of ~1.6×. Furthermore "standard" in an insurer's mouth means its **insured-lives** class, which is better again than the general population (see §3's note). **The proposition is the spread the market currently ignores, not parity — and it is the diabetes-attributable slice of that spread, not the whole 4×** (§2.3).
 
-A BU product for people with diabetes exists (myLife Diabetes-BU; reported to be reinsured by SCOR `[unverified]`; reported acceptance range HbA1c 4.5–7.5% without complications, per the insurer's product information) but is reported to be very expensive. The gap addressed here is better premium surcharges that reflect CGM and automated insulin delivery (AID) progress, together with a scalable, data-driven way to identify and verify the lower-risk subgroup at point of application.
+A BU product for people with diabetes exists (myLife Diabetes-BU; SCOR is named as reinsurer on the product page; reported acceptance range HbA1c 4.5–7.5% without complications, per the insurer's product information) but is reported to be very expensive. The gap addressed here is better premium surcharges that reflect CGM and automated insulin delivery (AID) progress, together with a scalable, data-driven way to identify and verify the lower-risk subgroup at point of application.
 
 The CGM Risk Score (CRS) is a proposed answer to this gap: a composite index derived from CGM time-series data — Time in Tight Range (TITR), coefficient of variation (CV), HbA1c variability — that quantifies glycemic control quality and maps it to risk bands. In the design, the insurer receives a score, not raw health data, and the applicant retains control of the raw data (legal aspects: §5.3, author's reading).
 
@@ -215,7 +215,7 @@ HbA1c alone is insufficient as the sole underwriting input — it is a 3-month a
 
 ### 4.1 Germany — myLife Diabetes-BU
 
-A diabetes-specific BU product (myLife Diabetes-BU, ~2019) exists in Germany. According to the insurer's product information it accepts applicants with HbA1c 4.5–7.5% and no complications; it is reported to be very expensive, and the reinsurer is reported to be SCOR `[unverified]`. The product's terms, pricing basis and claims experience were not checked and are not public. Its existence shows that cover for well-controlled T1D is offered; it says nothing here about how the surcharge was derived or whether CGM/AID data could refine it.
+A diabetes-specific BU product (myLife Diabetes-BU, ~2019) exists in Germany. According to the insurer's product information it accepts applicants with HbA1c 4.5–7.5% and no complications; it is reported to be very expensive, and SCOR is named as its reinsurer on the product page. The product's terms, pricing basis and claims experience were not checked and are not public. Its existence shows that cover for well-controlled T1D is offered; it says nothing here about how the surcharge was derived or whether CGM/AID data could refine it.
 
 ### 4.2 United Kingdom
 
