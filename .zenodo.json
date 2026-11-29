@@ -1,0 +1,24 @@
+{
+  "title": "CGM-based risk stratification of type 1 diabetes for life and disability insurance: evidence dossier (working draft v1.0)",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Evidence dossier on CGM-based risk stratification of type 1 diabetes for life and occupational-disability insurance: two evidence briefs, supporting evidence memos and actuarial notes, a research proposal, an open re-analysis question, an overview of the CGM Risk Score concept and the scripts that regenerate the figures. Working draft v1.0 (2026-11-29), not peer-reviewed. The project is paused (no insurer partner); the material is published for others to use, check and build on. Texts, tables and figures: CC BY 4.0; scripts and build files: MIT. Third-party material is not covered.",
+  "creators": [
+    {
+      "name": "Reinhold, Bernd",
+      "affiliation": "Diabsurance"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "type 1 diabetes",
+    "continuous glucose monitoring",
+    "life insurance",
+    "disability insurance",
+    "underwriting",
+    "mortality"
+  ],
+  "version": "1.0",
+  "access_right": "open",
+  "language": "eng"
+}
