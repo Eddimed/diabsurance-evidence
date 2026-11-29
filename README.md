@@ -50,12 +50,16 @@ Texts, tables and figures: **CC BY 4.0**. Scripts and build files: **MIT**. Copy
 
 Reinhold B (2026). *CGM-based risk stratification of type 1 diabetes for life and disability insurance: evidence dossier (working draft v1.0).* Diabsurance. <https://github.com/Eddimed/diabsurance-evidence> (a DOI will follow once the repository is deposited). Machine-readable: [`CITATION.cff`](CITATION.cff).
 
+## Contributing
+
+This repository is a citable snapshot, not an actively maintained project. Release v1.0 is tagged so that it can be cited (a DOI will follow); changes after that are made as new, tagged versions. Issues are open for corrections, new sources and counter-evidence. Because the project is paused, replies may take time, and there is no backlog or contribution guide yet; these will be added if someone wants to build on the material.
+
 ## Contact
 
-Dr. Bernd Reinhold — bernd.reinhold@diabsurance.de. Corrections, new sources and counter-evidence are welcome; please open an issue.
+Dr. Bernd Reinhold — bernd.reinhold@diabsurance.de.
 
 ---
 
 ## Kurzfassung (Deutsch)
 
-Dieses Repository sammelt die Evidenz dafür, dass bei Menschen mit Typ-1-Diabetes, die ein CGM oder ein AID-System nutzen, bessere Einstellung und weniger Komplikationen in den Prämien der Risikolebens- und der Berufsunfähigkeitsversicherung berücksichtigt werden sollten. Das Projekt ist pausiert, weil sich kein Versicherer als Partner fand; die Arbeit wird offen veröffentlicht, damit andere sie aufgreifen. Es gibt bereits ein BU-Angebot für Menschen mit Diabetes (myLife Diabetes-BU), es ist aber sehr teuer; es geht um bessere Prämienzuschläge, die den technischen Fortschritt widerspiegeln. Texte stehen unter CC BY 4.0, Skripte unter MIT. Die Fassung ist ein Arbeitsstand ohne Peer-Review; offene Punkte stehen oben unter "Known open items". Der Einstieg ist [`exec_brief_de.md`](exec_brief_de.md).
+Dieses Repository sammelt die Evidenz dafür, dass bei Menschen mit Typ-1-Diabetes, die ein CGM oder ein AID-System nutzen, bessere Einstellung und weniger Komplikationen in den Prämien der Risikolebens- und der Berufsunfähigkeitsversicherung berücksichtigt werden sollten. Das Projekt ist pausiert, weil sich kein Versicherer als Partner fand; die Arbeit wird offen veröffentlicht, damit andere sie aufgreifen. Es gibt bereits ein BU-Angebot für Menschen mit Diabetes (myLife Diabetes-BU), es ist aber sehr teuer; es geht um bessere Prämienzuschläge, die den technischen Fortschritt widerspiegeln. Texte stehen unter CC BY 4.0, Skripte unter MIT. Die Fassung ist ein Arbeitsstand ohne Peer-Review; offene Punkte stehen oben unter "Known open items". Das Repository ist ein zitierbarer Stand und kein aktiv gepflegtes Projekt; Korrekturen und neue Quellen sind als Issues willkommen, Antworten können dauern. Der Einstieg ist [`exec_brief_de.md`](exec_brief_de.md).
