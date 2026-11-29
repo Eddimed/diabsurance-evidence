@@ -121,7 +121,7 @@ Only after these three does the CGM-specific work — Kim's within-user gradient
 
 ### Relevant published authorship
 
-Dr. A. Heider (Gen Re) authored NetLetter RC 2023-3, the smoker-BU incidence-relativity method that is the CRS's structural template (`genre_rc23_3_raucherstatus_analysis.md`); his public Gen Re contributor profile reports involvement in deriving DAV 2021 I, the base table the CRS modifies.
+Dr. A. Heider (Gen Re) authored NetLetter RC 2023-3, the smoker-BU incidence-relativity method that is the CRS's structural template (`genre_rc23_3_raucherstatus_analysis.md`).
 
 ## Consumed by
 
