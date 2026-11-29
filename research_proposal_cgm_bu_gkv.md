@@ -6,7 +6,7 @@
 **Proposed by**: Dr. Bernd Reinhold (Diabsurance), diabsurance.de — **open to any research group** that wants to take it up; no commitment to a collaboration is attached  
 **Status**: working draft v1.0, 2026-11-29. The CGM Risk Score (CRS) project this question came from is paused (no insurer partner); the proposal is published for others to use.  
 **Suitable lead**: a claims-data / health-services epidemiologist (Versorgungsforschung) as academic lead — the institutional FDZ applicant who holds the ethics vote and runs the analysis  
-**Other parties**: DRV Bund (pension-insurance data linkage); downstream users: DAV, BU insurers, G-BA; funders such as BMBF / Horizon Europe  
+**Other parties**: DRV Bund (pension-insurance data linkage); downstream users: DAV, BU insurers, G-BA; funders such as the federal research ministry / Horizon Europe  
 **Data sources**: FDZ Gesundheit (BfArM), DRV Forschungsdatenzentrum  
 
 ---
@@ -62,7 +62,7 @@ Adding individual-level CGM metrics (GMI, TIR, TITR, CV) is **not an incremental
 | Linkage | Pseudonym-level FDZ↔DRV | + Vertrauensstelle/record-linkage across independent controllers |
 | Analysis | Proxy association | **Dose-response on TIR/CV bands** — the evidence CRS band-pricing needs |
 | Timeline | ~30–42 months | **+12–24 months**, plus stall risk on the §303-linkage question |
-| Funding scale | Lean linkage study | BMBF/Horizon scale (data management, DPIA, legal, linkage infrastructure) |
+| Funding scale | Lean linkage study | federal-research-ministry / Horizon scale (data management, DPIA, legal, linkage infrastructure) |
 
 **Recommended sequencing.** Run Phase 1 as the fast, robust foundation that establishes the *direction* of the CGM signal and the credibility for the Phase 2 work; pursue the biomarker dose-response as a **separately-funded Phase 2 module** (DPV-anchored or via a manufacturer partnership, potentially a nested sub-cohort) so the expensive, legally-fragile work never holds the base study hostage. This mirrors the independence of research and product development described in "Relation to product development" below.
 
@@ -208,7 +208,7 @@ The FDZ Gesundheit application portal opened in October 2025, consolidating GKV 
 
 ### Significance
 
-This study would provide the first German evidence linking CGM-based diabetes management to occupational disability incidence — filling a gap that currently prevents actuarially justified, individualised BU underwriting for T1D. Results would be relevant to the DAV (Deutsche Aktuarvereinigung), BU insurers, the G-BA (DMP design), and research funders (BMBF, Horizon Europe).
+This study would provide the first German evidence linking CGM-based diabetes management to occupational disability incidence — filling a gap that currently prevents actuarially justified, individualised BU underwriting for T1D. Results would be relevant to the DAV (Deutsche Aktuarvereinigung), BU insurers, the G-BA (DMP design), and research funders (the federal research ministry, Horizon Europe).
 
 **Target journals**: *Diabetologia*, *Diabetes Care*, *European Journal of Health Economics*; for the actuarial-translation output additionally *European Actuarial Journal* / *Blätter der DGVFM*
 

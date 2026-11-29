@@ -8,7 +8,7 @@
 **Vorgeschlagen von**: Dr. Bernd Reinhold (Diabsurance), diabsurance.de – **offen für jede Forschungsgruppe**, die ihn aufgreifen möchte; an den Antrag ist keine Zusammenarbeit geknüpft  
 **Stand**: Arbeitsstand v1.0, 2026-11-29. Das Projekt zum CGM Risk Score (CRS), aus dem die Frage stammt, ruht (kein Versicherer als Partner); der Antrag wird zur Nutzung durch andere veröffentlicht.  
 **Geeignete Leitung**: ein/e Epidemiolog:in für Abrechnungsdaten / Versorgungsforschung als akademische Studienleitung – die antragstellende Person am FDZ, die das Ethikvotum hält und die Analyse durchführt  
-**Weitere Beteiligte**: DRV Bund (Verknüpfung der Rentendaten); nachgelagerte Nutzer: DAV, BU-Versicherer, G-BA; Förderer wie BMBF / Horizon Europe  
+**Weitere Beteiligte**: DRV Bund (Verknüpfung der Rentendaten); nachgelagerte Nutzer: DAV, BU-Versicherer, G-BA; Förderer wie das Bundesforschungsministerium / Horizon Europe  
 **Datenquellen**: FDZ Gesundheit (BfArM), Forschungsdatenzentrum der DRV  
 
 ---
@@ -64,7 +64,7 @@ Die Aufnahme individueller CGM-Kennzahlen (GMI, TIR, TITR, CV) ist **keine inkre
 | Verknüpfung | Pseudonymebene FDZ↔DRV | + Vertrauensstelle / Record Linkage über unabhängige Verantwortliche |
 | Analyse | Assoziation mit Näherungsgröße | **Dosis-Wirkung über TIR-/CV-Bänder** – die Evidenz, die die CRS-Bandpreisgestaltung braucht |
 | Zeitplan | ca. 30–42 Monate | **+12–24 Monate**, zuzüglich Stillstandsrisiko bei der §303-Verknüpfungsfrage |
-| Fördervolumen | Schlanke Verknüpfungsstudie | BMBF-/Horizon-Größenordnung (Datenmanagement, DSFA, Recht, Verknüpfungsinfrastruktur) |
+| Fördervolumen | Schlanke Verknüpfungsstudie | Größenordnung von Bundesforschungsministerium und Horizon (Datenmanagement, DSFA, Recht, Verknüpfungsinfrastruktur) |
 
 **Empfohlene Reihenfolge.** Phase 1 als schnelles, robustes Fundament durchführen, das die *Richtung* des CGM-Signals etabliert und die Glaubwürdigkeit für die Phase-2-Arbeit schafft; die Biomarker-Dosis-Wirkung als **separat finanziertes Phase-2-Modul** verfolgen (DPV-verankert oder über eine Herstellerpartnerschaft, ggf. als eingebettete Teilkohorte), damit die teure, rechtlich fragile Arbeit nie die Basisstudie in Geiselhaft nimmt. Das entspricht der Unabhängigkeit von Forschung und Produktentwicklung unter „Verhältnis zur Produktentwicklung“ weiter unten.
 
@@ -210,7 +210,7 @@ Das Antragsportal des FDZ Gesundheit wurde im Oktober 2025 eröffnet und bündel
 
 ### Bedeutung
 
-Diese Studie würde die erste deutsche Evidenz liefern, die CGM-basiertes Diabetesmanagement mit der Inzidenz von Berufsunfähigkeit verknüpft – und damit eine Lücke füllen, die derzeit eine aktuariell begründete, individualisierte BU-Risikoprüfung für T1D verhindert. Die Ergebnisse wären relevant für die DAV (Deutsche Aktuarvereinigung), BU-Versicherer, den G-BA (DMP-Gestaltung) und Forschungsförderer (BMBF, Horizon Europe).
+Diese Studie würde die erste deutsche Evidenz liefern, die CGM-basiertes Diabetesmanagement mit der Inzidenz von Berufsunfähigkeit verknüpft – und damit eine Lücke füllen, die derzeit eine aktuariell begründete, individualisierte BU-Risikoprüfung für T1D verhindert. Die Ergebnisse wären relevant für die DAV (Deutsche Aktuarvereinigung), BU-Versicherer, den G-BA (DMP-Gestaltung) und Forschungsförderer (Bundesforschungsministerium, Horizon Europe).
 
 **Zieljournale**: *Diabetologia*, *Diabetes Care*, *European Journal of Health Economics*; für den aktuariellen Übersetzungs-Output zusätzlich *European Actuarial Journal* / *Blätter der DGVFM*
 
