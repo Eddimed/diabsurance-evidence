@@ -1,12 +1,12 @@
 <!-- Deutsche Arbeitsübersetzung von research_proposal_cgm_bu_gkv.md (Stand 2026-11-12). Maßgeblich bleibt das englische Original; bei Änderungen dort ist diese Fassung nachzuziehen. -->
 
-# Forschungsantrag
+# Forschungsvorschlag
 
 ## CGM-Nutzung und Berufsunfähigkeitsrisiko bei Typ-1-Diabetes:
 ## Eine retrospektive Kohortenstudie mit deutschen Abrechnungsdaten
 
-**Vorgeschlagen von**: Dr. Bernd Reinhold (Diabsurance), diabsurance.de – **offen für jede Forschungsgruppe**, die ihn aufgreifen möchte; an den Antrag ist keine Zusammenarbeit geknüpft  
-**Stand**: Arbeitsstand v1.0, 2026-11-29. Das Projekt zum CGM Risk Score (CRS), aus dem die Frage stammt, ruht (kein Versicherer als Partner); der Antrag wird zur Nutzung durch andere veröffentlicht.  
+**Vorgeschlagen von**: Dr. Bernd Reinhold (Diabsurance), diabsurance.de – **offen für jede Forschungsgruppe**, die ihn aufgreifen möchte; an den Vorschlag ist keine Zusammenarbeit geknüpft  
+**Stand**: Arbeitsstand v1.0, 2026-11-29. Das Projekt zum CGM Risk Score (CRS), aus dem die Frage stammt, ruht (kein Versicherer als Partner); der Vorschlag wird zur Nutzung durch andere veröffentlicht.  
 **Geeignete Leitung**: ein/e Epidemiolog:in für Abrechnungsdaten / Versorgungsforschung als akademische Studienleitung – die antragstellende Person am FDZ, die das Ethikvotum hält und die Analyse durchführt  
 **Weitere Beteiligte**: DRV Bund (Verknüpfung der Rentendaten); nachgelagerte Nutzer: DAV, BU-Versicherer, G-BA; Förderer wie das Bundesforschungsministerium / Horizon Europe  
 **Datenquellen**: FDZ Gesundheit (BfArM), Forschungsdatenzentrum der DRV  
@@ -42,7 +42,7 @@ Das Design ist durch das begrenzt, was deutsche Routine-Abrechnungsdaten struktu
 
 - **Residuelles Confounding durch Indikation und Verhalten.** Die CGM-Verordnung korreliert mit Technikaffinität, Gesundheitsengagement und Versorgungssetting. Selbst bei Propensity-Matching auf die beobachtbaren Kovariaten (Alter, Geschlecht, Beruf, Diabetesdauer, Insulinapplikation, Komorbiditätscodes) vermischt der geschätzte Effekt die Technologie mit der Selbstselektion derjenigen, die sie erhalten und dauerhaft nutzen. Das ist dem Näherungsdesign inhärent und begrenzt die Aussage auf *Assoziation*, nicht auf belegte Kausalität – der G-BA-Erstattungsbeschluss von 2016 als Quelle für Unterschiede im Zugang mildert dies, hebt es aber nicht auf, weil die Zuteilung innerhalb der erstattungsberechtigten Population nicht zufällig ist.
 
-- **Granularität der Endpunktverknüpfung.** Erwerbsminderungsrente (DRV) und Krankengeld >6 Monate (GKV §44) sind ICD-verknüpfte administrative Endpunkte; die Zuordnung einer EM-Rente speziell zum Diabetes gegenüber einer komorbiden Ursache hängt von der Kodierpraxis ab, und die beiden Datenhalter (FDZ Gesundheit, DRV-FDZ) müssen auf Pseudonymebene verknüpft werden, was der Antrag ausdrücklich vorsehen muss.
+- **Granularität der Endpunktverknüpfung.** Erwerbsminderungsrente (DRV) und Krankengeld >6 Monate (GKV §44) sind ICD-verknüpfte administrative Endpunkte; die Zuordnung einer EM-Rente speziell zum Diabetes gegenüber einer komorbiden Ursache hängt von der Kodierpraxis ab, und die beiden Datenhalter (FDZ Gesundheit, DRV-FDZ) müssen auf Pseudonymebene verknüpft werden, was der Vorschlag ausdrücklich vorsehen muss.
 
 *Konsequenz:* Dieselbe strukturelle Lücke wiederholt sich im gesamten Ökosystem – die Biomarker-Auflösung, auf die der CRS (CGM Risk Score) angewiesen ist (TIR/TBR/CV), existiert nur in der CGM-Datenschicht, nicht in Routine-Abrechnungsdaten oder bestehenden Voranfrage-Kanälen (vgl. `evidence/public_data.md` Quelle 4 zur reinen HbA1c-Risikovoranfrage von myLife). Diese Studie kann die *Richtung* des CGM-Signals auf die Inzidenz von Berufsunfähigkeit validieren; der *abgestufte* Biomarker-Effekt, auf dem das Produkt seine Preise aufbaut, erfordert einen eigenen CGM-Datenpfad, keine Abrechnungsdaten-Verknüpfung.
 
@@ -50,13 +50,13 @@ Das Design ist durch das begrenzt, was deutsche Routine-Abrechnungsdaten struktu
 
 Die Aufnahme individueller CGM-Kennzahlen (GMI, TIR, TITR, CV) ist **keine inkrementelle Ergänzung dieses Designs, sondern ein Wechsel der Datenarchitektur** und wird besser als zweite Phase verfolgt, statt in Phase 1 eingebaut zu werden. Die Begründung bestimmt Machbarkeit, Zeitplan sowie den Ethik- und Datenschutzpfad.
 
-**Warum es architektonisch und nicht inkrementell ist.** Das reine Abrechnungsdaten-Design (dieser Antrag) ist gerade deshalb schnell und mit geringem Aufwand verbunden, weil es auf abgeschirmte gesetzliche Sekundärdaten (FDZ Gesundheit §303, DRV-FDZ) ohne Patientenkontakt und ohne individuelle Einwilligung zurückgreift. CGM-Biomarker finden sich in diesen Datensätzen nirgends – sie liegen in Geräte-/Herstellerclouds (LibreView, Clarity, CareLink) und in klinischen Registern, vor allem im **DPV** (ZIBMT Ulm, Gruppe Holl), das HbA1c und zunehmend CGM-/AGP-Kennzahlen führt. Sie zu erreichen bedeutet, eine **dritte, unabhängig kontrollierte Quelle auf Individualebene** zu verknüpfen, womit jede vereinfachende Eigenschaft des Basisdesigns entfällt.
+**Warum es architektonisch und nicht inkrementell ist.** Das reine Abrechnungsdaten-Design (dieser Vorschlag) ist gerade deshalb schnell und mit geringem Aufwand verbunden, weil es auf abgeschirmte gesetzliche Sekundärdaten (FDZ Gesundheit §303, DRV-FDZ) ohne Patientenkontakt und ohne individuelle Einwilligung zurückgreift. CGM-Biomarker finden sich in diesen Datensätzen nirgends – sie liegen in Geräte-/Herstellerclouds (LibreView, Clarity, CareLink) und in klinischen Registern, vor allem im **DPV** (ZIBMT Ulm, Gruppe Holl), das HbA1c und zunehmend CGM-/AGP-Kennzahlen führt. Sie zu erreichen bedeutet, eine **dritte, unabhängig kontrollierte Quelle auf Individualebene** zu verknüpfen, womit jede vereinfachende Eigenschaft des Basisdesigns entfällt.
 
 **Die tragende offene Frage (vor der Planung zu klären).** §303-SGB-V-Daten sind zweckgebunden (§303e) und strukturell gegen die Verknüpfung mit externen Individualdaten abgeschirmt. Ob DPV-/Geräte-Biomarker überhaupt mit der FDZ-Kohorte verknüpft werden dürfen, ist eine **Rechtsfrage mit einem realistischen „Nein“** – verbindlich mit BfArM/FDZ Gesundheit zu klären, bevor irgendein Biomarker-Design festgelegt wird. Ist die Verknüpfung untersagt, muss die Biomarker-Studie **auf das Register umschwenken** (DPV ↔ DRV) und das FDZ aufgeben – eine *andere* Studie, mit der Zentrumsselektion des DPV (tertiäre Zentren) und der uneinheitlichen Vollständigkeit der CGM-Kennzahlen als Preis für den Zugang zu den Kennzahlen.
 
 **Was sich ändert, kompakt:**
 
-| Dimension | Phase 1 (dieser Antrag – CGM als Näherungsgröße) | Phase 2 (Biomarker-Erweiterung) |
+| Dimension | Phase 1 (dieser Vorschlag – CGM als Näherungsgröße) | Phase 2 (Biomarker-Erweiterung) |
 |---|---|---|
 | Datenquellen | 2, gesetzlich | 3+, eine ohne automatische Übermittlungsgrundlage |
 | Rechtsgrundlage | §303e SGB V, §75 SGB X – keine Einwilligung | Broad Consent oder Art. 9(2)(j) DSGVO + Landesdatenschutzbeauftragte; **DSFA (Art. 35) erforderlich** |
