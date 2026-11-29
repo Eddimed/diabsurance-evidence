@@ -1,7 +1,7 @@
 # Open research question: does glycaemic variability predict outcomes within good mean control?
 
 **Proposed by**: Dr. Bernd Reinhold (Diabsurance), diabsurance.de — open to any research group or data holder; no commitment to a collaboration is attached  
-**Status**: working draft v1.0, 2026-11-29. The CGM Risk Score (CRS) project this question came from is paused (no insurer partner); the question is published for anyone who can ask it of a suitable dataset.  
+**Status**: working draft v1.0, 2026-11-29. The [CGM Risk Score (CRS)](crs_overview_de.md) (overview in German) project this question came from is paused (no insurer partner); the question is published for anyone who can ask it of a suitable dataset.  
 **Type**: re-analysis of an existing cohort, not a new study  
 **Companion to**: [`research_proposal_cgm_bu_gkv.md`](research_proposal_cgm_bu_gkv.md) (claims-data cohort study); this question does not depend on it and can be taken up on its own. German version: [`research_question_variability_reanalysis_de.md`](research_question_variability_reanalysis_de.md).
 

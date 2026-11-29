@@ -4,7 +4,7 @@
 ## A Retrospective Cohort Study Using German Claims Data
 
 **Proposed by**: Dr. Bernd Reinhold (Diabsurance), diabsurance.de — **open to any research group** that wants to take it up; no commitment to a collaboration is attached  
-**Status**: working draft v1.0, 2026-11-29. The CGM Risk Score (CRS) project this question came from is paused (no insurer partner); the proposal is published for others to use.  
+**Status**: working draft v1.0, 2026-11-29. The [CGM Risk Score (CRS)](crs_overview_de.md) (overview in German) project this question came from is paused (no insurer partner); the proposal is published for others to use.  
 **Suitable lead**: a claims-data / health-services epidemiologist (Versorgungsforschung) as academic lead — the institutional FDZ applicant who holds the ethics vote and runs the analysis  
 **Other parties**: DRV Bund (pension-insurance data linkage); downstream users: DAV, BU insurers, G-BA; funders such as the federal research ministry / Horizon Europe  
 **Data sources**: FDZ Gesundheit (BfArM), DRV Forschungsdatenzentrum  
