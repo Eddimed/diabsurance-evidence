@@ -52,11 +52,11 @@ Texte, Tabellen und Abbildungen: **CC BY 4.0**. Skripte und Build-Dateien: **MIT
 
 ## Zitieren
 
-Reinhold B (2026). *CGM-based risk stratification of type 1 diabetes for life and disability insurance: evidence dossier (working draft v1.0).* Diabsurance. <https://github.com/Eddimed/diabsurance-evidence> (ein DOI folgt nach der Hinterlegung des Repositories). Maschinenlesbar: [`CITATION.cff`](CITATION.cff).
+Reinhold B (2026). *CGM-based risk stratification of type 1 diabetes for life and disability insurance: evidence dossier (working draft v1.0).* Diabsurance. Version 1.0, Zenodo. <https://doi.org/10.5281/zenodo.24664563> (DOI dieser Version; [10.5281/zenodo.24664562](https://doi.org/10.5281/zenodo.24664562) verweist auf die jeweils neueste Version). Repository: <https://github.com/Eddimed/diabsurance-evidence>. Maschinenlesbar: [`CITATION.cff`](CITATION.cff).
 
 ## Mitwirken
 
-Dieses Repository ist ein zitierbarer Stand und kein aktiv gepflegtes Projekt. Das Release v1.0 wird getaggt, damit es zitiert werden kann (ein DOI folgt); spätere Änderungen erscheinen als neue, getaggte Versionen. Issues sind offen für Korrekturen, neue Quellen und Gegenevidenz. Da das Projekt ruht, können Antworten dauern, und es gibt noch kein Backlog und keinen Beitragsleitfaden; beides wird ergänzt, falls jemand auf dem Material aufbauen möchte.
+Dieses Repository ist ein zitierbarer Stand und kein aktiv gepflegtes Projekt. Das Release v1.0 wird getaggt, damit es zitiert werden kann (DOI: [10.5281/zenodo.24664563](https://doi.org/10.5281/zenodo.24664563)); spätere Änderungen erscheinen als neue, getaggte Versionen. Issues sind offen für Korrekturen, neue Quellen und Gegenevidenz. Da das Projekt ruht, können Antworten dauern, und es gibt noch kein Backlog und keinen Beitragsleitfaden; beides wird ergänzt, falls jemand auf dem Material aufbauen möchte.
 
 ## Kontakt
 

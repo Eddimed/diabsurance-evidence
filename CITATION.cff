@@ -9,6 +9,7 @@ authors:
     affiliation: "Diabsurance"
     email: "bernd.reinhold@diabsurance.de"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24664562
 repository-code: "https://github.com/Eddimed/diabsurance-evidence"
 url: "https://github.com/Eddimed/diabsurance-evidence"
 abstract: "Evidence dossier on CGM-based risk stratification of type 1 diabetes for life and occupational-disability insurance (working draft, not peer-reviewed). Texts, tables and figures are CC BY 4.0; scripts and build files are MIT."
