@@ -32,7 +32,7 @@ This repository collects the evidence behind one idea: for people with type 1 di
 
 ## Conflict of interest
 
-The author is an insurance broker (§34d GewO) and has T1D himself. He developed the CRS concept with a commercial aim and keeps a professional interest in better BU cover for people with diabetes. Publishing the calibration openly gives it to every insurer and reinsurer, including those it might compete with; that was a conscious decision.
+The author is an insurance broker (§34d GewO) and lives with T1D. The CRS concept was developed with a commercial aim, and the author keeps a professional interest in better BU cover for people with diabetes.
 
 ## Funding
 
