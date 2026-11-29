@@ -79,7 +79,7 @@ Die Aufnahme individueller CGM-Kennzahlen (GMI, TIR, TITR, CV) ist **keine inkre
 | Schwere Hypoglykämie, 21–40 J. **29,9** / 41–60 J. **38,1** pro 100 PJ | Schütt 2012 (DPV) | Stand **September 2010** |
 | DKA-Aufnahmen, Erwachsene **2,5** (95-%-KI 2,1–3,0), 18–30 J. **4,03** pro 100 PJ | Kalscheuer 2019 (DPV) | **2000–2016** |
 
-Beide liegen vor einer nennenswerten CGM-Verbreitung, und beide liegen gänzlich vor AID. Deutschland ist von ca. 15 % CGM-Nutzung bei Erwachsenen 2017 auf **>80 % im Jahr 2024** gekommen (`evidence/cgm_uptake_global.md`) – die Exposition, auf der der CRS aufbaut, hat sich also vollständig verändert, *nachdem* der Endpunkt, den sie beeinflussen soll, zuletzt gemessen wurde. **Meiner Recherche nach existiert keine aktuelle deutsche SH- oder DKA-Rate für Erwachsene.**
+Beide liegen vor einer nennenswerten CGM-Verbreitung, und beide liegen gänzlich vor AID. Deutschland ist von ca. 15 % CGM-Nutzung bei Erwachsenen 2017 auf **>80 % im Jahr 2024** gekommen (`evidence/cgm_uptake_global.md`) – die Exposition, auf der der CRS aufbaut, hat sich also vollständig verändert, *nachdem* der Endpunkt, den sie beeinflussen soll, zuletzt gemessen wurde. **Nach Recherche des Autors existiert keine aktuelle deutsche SH- oder DKA-Rate für Erwachsene.**
 
 **Warum das mehr ist als eine fehlende Zahl.** Ein Versicherer, der heute das Risiko akuter Ereignisse bei erwachsenen T1D in Deutschland bepreist, hat keine aktuelle Rate, an der er sich orientieren kann; er muss entweder eine Baseline von 2010 verwenden oder koreanische (Kim 2026) bzw. US-Raten (Pratley 2020) importieren. Die *Richtung* des CGM-Effekts auf akute Ereignisse ist gut belegt – es ist die sauberste Endpunktklasse des Dossiers (Kim innerhalb der Nutzer: DKA −60 % / SH −61,5 %; Karges 2023 DPV innerhalb des Registers: DKA-IRR 0,51, SH-IRR 0,76; Pratley-RCT SH 22,4 → 1,9) –, aber das deutsche *Niveau* nach 2016 ist schlicht unbekannt. Eine auf Relativwerten kalibrierte CRS-Bandstruktur bräuchte eine absolute Basisrate, an die sie anknüpfen könnte.
 
@@ -112,7 +112,7 @@ Das Antragsportal des FDZ Gesundheit wurde im Oktober 2025 eröffnet und bündel
 |---|---|
 | **Akademische Leitung** (jede geeignete Gruppe) | FDZ-Antrag (institutionelle Zugehörigkeit erforderlich), Ethikvotum, epidemiologische Analyse |
 | **DRV Bund** | Verknüpfung der Daten zur Erwerbsminderungsrente |
-| **Autor (Dr. B. Reinhold)** | Forschungsfrage und fachlicher Input auf Anfrage; keine weitere Verpflichtung |
+| **Autor (Dr. B. Reinhold)** | Forschungsfrage und fachlicher Input auf Anfrage |
 | **Aktuarielle / versicherungswissenschaftliche Ko-Prüfer:in** (DGVFM/DAV-nahes Institut) | Ko-Investigator, **nicht** PI – die epidemiologische Leitung behält Datenzugang und Ethik. Begrenzte Rolle: die epidemiologischen Endpunkte in aktuariell nutzbare BU-Inzidenzmaße übersetzen (EM-Renten-Inzidenz abgebildet auf die Struktur der DAV-BU-Tafel, Select/Ultimate), die Kalibrierung der Phase-2-Biomarkerbänder mitgestalten und die Verbreitung in den DAV-/DGVFM-Kanal tragen. Die Beteiligung wächst mit der Phase (beratend in Phase 1, zentral in Phase 2). |
 
 ### Bedeutung

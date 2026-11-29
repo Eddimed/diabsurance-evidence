@@ -44,13 +44,13 @@ The design is constrained by what German routine claims data structurally contai
 
 - **Outcome-linkage granularity.** Erwerbsminderungsrente (DRV) and Krankengeld >6 months (GKV §44) are ICD-linked administrative endpoints; attribution of an EM-Rente specifically to diabetes vs. a comorbid cause depends on coding practice, and the two data holders (FDZ Gesundheit, DRV-FDZ) must be linked at pseudonym level, which the application must explicitly provision for.
 
-*Implication:* the same structural gap recurs across the ecosystem — the biomarker resolution the CRS (CGM Risk Score) depends on (TIR/TBR/CV) exists only in the CGM-data layer, not in routine claims or existing pre-inquiry rails (cf. `evidence/public_data.md` Source 4 on myLife's HbA1c-only Risikovoranfrage). This study can validate the *direction* of the CGM signal on occupational-disability incidence; the *graded* biomarker effect the product prices on requires a bespoke CGM-data path, not claims linkage.
+*Implication:* the same structural gap recurs across the ecosystem — the biomarker resolution the CRS (CGM Risk Score) depends on (TIR/TBR/CV) exists only in the CGM-data layer, not in routine claims or existing pre-inquiry rails (cf. `evidence/public_data.md` Source 4 on myLife's HbA1c-only Risikovoranfrage). This study can validate the *direction* of the CGM signal on occupational-disability incidence; the *graded* biomarker effect the product prices on requires an additional CGM-data path.
 
 ### Design Variants: Biomarker Extension
 
 Adding individual-level CGM metrics (GMI, TIR, TITR, CV) is **not an incremental add to this design — it is a change of data architecture**, and is best pursued as a second phase rather than folded into Phase 1. The reasoning determines feasibility, timeline, and the ethics/data-protection pathway.
 
-**Why it is architectural, not incremental.** The claims-only design (this proposal) is fast and low-burden *precisely because* it draws on ring-fenced statutory secondary data (FDZ Gesundheit §303, DRV-FDZ) with no patient contact and no individual consent. CGM biomarkers live nowhere in those datasets — they sit in device/manufacturer clouds (LibreView, Clarity, CareLink) and clinical registries, chiefly **DPV** (ZIBMT Ulm, Holl group), which carries HbA1c and increasingly CGM/AGP metrics. Reaching them means linking a **third, independently-controlled individual-level source**, which removes every simplifying property of the base design.
+**Why it is architectural, not incremental.** The claims-only design (this proposal) is fast and low-burden *precisely because* it draws on ring-fenced statutory secondary data (FDZ Gesundheit §303, DRV-FDZ) with no patient contact and no individual consent. CGM biomarkers live nowhere in those datasets — they sit in device/manufacturer clouds (LibreView, Clarity, CareLink) and clinical registries, chiefly **DPV**, which carries HbA1c and increasingly CGM/AGP metrics. Reaching them means linking a **third, independently-controlled individual-level source**, which removes every simplifying property of the base design.
 
 **The load-bearing open question (resolve before planning).** §303 SGB V data are purpose-bound (§303e) and structurally shielded from linkage to external individual data. Whether DPV/device biomarkers may be linked to the FDZ cohort at all is a **legal question with a realistic "no"** — to be confirmed bindingly with BfArM/FDZ Gesundheit before any biomarker design is committed. If linkage is barred, the biomarker study must **re-anchor on the registry** (DPV ↔ DRV), abandoning FDZ — a *different* study, with DPV's tertiary-centre selection and variable CGM-metric completeness as the trade-off for gaining the metrics.
 
@@ -66,7 +66,7 @@ Adding individual-level CGM metrics (GMI, TIR, TITR, CV) is **not an incremental
 | Timeline | ~30–42 months | **+12–24 months**, plus stall risk on the §303-linkage question |
 | Funding scale | Lean linkage study | federal-research-ministry / Horizon scale (data management, DPIA, legal, linkage infrastructure) |
 
-**Recommended sequencing.** Run Phase 1 as the fast, robust foundation that establishes the *direction* of the CGM signal and the credibility for the Phase 2 work; pursue the biomarker dose-response as a **separately-funded Phase 2 module** (DPV-anchored or via a manufacturer partnership, potentially a nested sub-cohort) so the expensive, legally-fragile work never holds the base study hostage. This mirrors the independence of research and product development described in "Relation to product development" below.
+**Recommended sequencing.** Run Phase 1 as the fast, robust foundation that establishes the *direction* of the CGM signal and the credibility for the Phase 2 work; pursue the biomarker dose-response as a **separately-funded Phase 2 module** (DPV-anchored or via a manufacturer partnership, potentially a nested sub-cohort) so that the base study is not put at risk.
 
 ### Adjacent study (distinct, and far cheaper): contemporary German adult SH and DKA rates
 
@@ -77,9 +77,9 @@ Adding individual-level CGM metrics (GMI, TIR, TITR, CV) is **not an incremental
 | Severe hypoglycaemia, 21–40 y **29.9** / 41–60 y **38.1** per 100 py | Schütt 2012 (DPV) | as of **September 2010** |
 | DKA admissions, adults **2.5** (95% CI 2.1–3.0), 18–30 y **4.03** per 100 py | Kalscheuer 2019 (DPV) | **2000–2016** |
 
-Both predate meaningful CGM penetration, and both predate AID entirely. Germany went from ~15% adult CGM use in 2017 to **>80% in 2024** (`evidence/cgm_uptake_global.md`) — so the exposure that the CRS is built on changed completely *after* the last measurement of the outcome it is supposed to affect. **No contemporary German adult SH or DKA rate exists.**
+Both predate meaningful CGM penetration, and both predate AID entirely. Germany went from ~15% adult CGM use in 2017 to **>80% in 2024** (`evidence/cgm_uptake_global.md`) — so the exposure that the CRS is built on changed completely *after* the last measurement of the outcome it is supposed to affect. **According to the author's research, no contemporary German adult SH or DKA rate exists.**
 
-**Why this matters more than a missing number.** An insurer pricing acute-event risk in German adult T1D today has no current rate to price against; it must either use a 2010 baseline or import Korean (Kim 2026) or US (Pratley 2020) rates. The *direction* of the CGM effect on acute events is well evidenced — it is the dossier's cleanest endpoint class (Kim within-user DKA −60% / SH −61.5%; Karges 2023 DPV within-registry DKA IRR 0.51, SH IRR 0.76; Pratley RCT SH 22.4 → 1.9) — but the German *level* post-2016 is simply unknown. A CRS band structure calibrated on relativities still needs an absolute base rate to attach to.
+**Why this matters more than a missing number.** An insurer pricing acute-event risk in German adult T1D today has no current rate to price against; it must either use a 2010 baseline or import Korean (Kim 2026) or US (Pratley 2020) rates. The *direction* of the CGM effect on acute events is well evidenced — it is the dossier's cleanest endpoint class (Kim within-user DKA −60% / SH −61.5%; Karges 2023 DPV within-registry DKA IRR 0.51, SH IRR 0.76; Pratley RCT SH 22.4 → 1.9) — but the German *level* post-2016 is simply unknown. A CRS band structure calibrated on relativities would need an absolute base rate to attach to.
 
 **Proposed design — deliberately minimal.**
 
@@ -90,7 +90,7 @@ Both predate meaningful CGM penetration, and both predate AID entirely. Germany 
 
 **Why it is cheap, and why that matters.** Unlike the main proposal above, this needs **one registry, no linkage, no DRV, no FDZ, no §303e purpose-binding question, no Vertrauensstelle, and no new consent** — the data are already collected under DPV's existing framework and the analysis is a repeat of two published designs. It is closer to a registry update than a new study, and it is publishable on its own terms: *"acute event rates in German adult type 1 diabetes before and after CGM saturation"* would be a self-contained paper.
 
-**Strategic value beyond the number.** A DPV-only study is a low-burden first step that also establishes a data path for the harder Phase 2 biomarker work above; sequencing it first would de-risk the expensive study rather than competing with it.
+**Strategic value beyond the number.** A DPV-only study is a low-burden first step that also establishes a data path for the harder Phase 2 biomarker work above; doing it first would take the more expensive study somewhat off the critical path rather than competing with it.
 
 **One data run, two open questions.** The same DPV extract could answer the **record-continuity question** — whether CGM records show gaps at the paediatric→adult transition, which bears on how much scoreable history a young applicant actually brings. That needs a *cohort* analysis rather than repeated cross-sections, but it is the same source and the same cohort.
 
