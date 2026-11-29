@@ -12,6 +12,7 @@ Dieses Repository sammelt die Evidenz hinter einer Idee: Bei Menschen mit Typ-1-
 
 | Datei | Inhalt |
 |---|---|
+| [`crs_overview_de.md`](crs_overview_de.md) | Übersicht: Was der CGM-Risikoscore ist, wie er ablaufen würde und was dafür belegt ist (deutsch) |
 | [`evidence_brief_mortality.md`](evidence_brief_mortality.md) | Leitdokument (englisch): T1D-Mortalitätsevidenz (Kim 2026, Wei 2025, DCCT/EDIC) und was sie für die Preisbildung in der Lebensversicherung bedeutet |
 | [`evidence_brief_reinsurance.md`](evidence_brief_reinsurance.md) | Dasselbe für die Berufsunfähigkeit (BU), englisch |
 | [`exec_brief_de.md`](exec_brief_de.md) | Deutsche Kurzfassung |

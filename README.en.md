@@ -12,6 +12,7 @@ This repository collects the evidence behind one idea: for people with type 1 di
 
 | File | What it is |
 |---|---|
+| [`crs_overview_de.md`](crs_overview_de.md) | Overview of the CGM Risk Score: what it is, how it would work and what is evidenced (German only for now) |
 | [`evidence_brief_mortality.md`](evidence_brief_mortality.md) | Lead document: T1D mortality evidence (Kim 2026, Wei 2025, DCCT/EDIC) and what it implies for life-insurance pricing |
 | [`evidence_brief_reinsurance.md`](evidence_brief_reinsurance.md) | The same for occupational disability (BU) |
 | [`exec_brief_de.md`](exec_brief_de.md) | German short summary |
