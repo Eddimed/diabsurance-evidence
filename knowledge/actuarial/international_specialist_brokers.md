@@ -6,7 +6,7 @@ International specialist-broker and specialist-insurer channels that underwrite 
 
 | Country | Channel | Lead names | Loading pattern (well-controlled T1D) |
 |---|---|---|---|
-| **United Kingdom** | Specialist brokers placing case-by-case at major insurers | Cura, LifeSearch (life / Risikoleben); National Friendly, Henry Dannell (income protection / BU-equivalent) | Reported +100–200% loading where HbA1c consistently <7% and no complications (brief-derived; not independently sourced) |
+| **United Kingdom** | Specialist brokers placing case-by-case at major insurers | specialist brokers for life (Risikoleben) and for income protection (BU-equivalent) | Reported +100–200% loading where HbA1c consistently <7% and no complications (brief-derived; not independently sourced) |
 | **France** | Mature CGM/AID reimbursement + general life-market underwriting | (no specialist broker chain on file — not surveyed) | Not directly characterised in dossier |
 | **Sweden** | Gold-standard NDR data → general-life-market underwriting | (no specialist broker chain on file — not surveyed) | Not directly characterised |
 | **Netherlands** | Mandatory AOV (disability) for the self-employed, planned for 2027 | (not surveyed) | Not established |
@@ -25,12 +25,12 @@ The pattern across markets where it has been characterised (UK in particular):
 
 ### UK — fastest CGM/AID rollout worldwide
 
-*(Specialist underwriters and brokers named in the briefs: **National Friendly**, **Vitality**, **Henry Dannell**. Where T1D is accepted, loadings are reported at **+100–200%**, often with diabetes-related exclusions attached; standard terms are theoretically reachable for adult-onset T1D with HbA1c <7% sustained 5+ years and zero complications, but are rare. The UK norm of reviewing **HbA1c trajectory across 3+ readings** rather than a single value is the practice closest to what a CRS formalises.)*
+*(Specialist underwriters and brokers operate in the UK market. Where T1D is accepted, loadings are reported at **+100–200%**, often with diabetes-related exclusions attached; standard terms are theoretically reachable for adult-onset T1D with HbA1c <7% sustained 5+ years and zero complications, but are rare. The UK norm of reviewing **HbA1c trajectory across 3+ readings** rather than a single value is the practice closest to what a CRS formalises.)*
 
 - Post-NICE NG17 (Aug 2022): CGM uptake among T1D adults **~4% → ~95%** in early 2024.
 - NICE TA943 (Dec 2023): NHS funding mandate for HCL/AID for eligible T1D adults + pediatric.
-- Specialist brokers **Cura** and **LifeSearch** are reported to place well-controlled T1D life risk at **+100–200% loading** (brief-derived; the underlying UK source is cited in the brief, not re-verified here).
-- Specialist BU / income-protection brokers **National Friendly** and **Henry Dannell** are reported to use HbA1c trajectory; +100–200% for consistent <7%.
+- UK specialist life brokers are reported to place well-controlled T1D life risk at **+100–200% loading** (no published source located here).
+- UK specialist BU / income-protection brokers are reported to use HbA1c trajectory; +100–200% for consistent <7%.
 - The UK is a possible forward-projection for German CGM rollout (`../../evidence_brief_mortality.md` §6.2).
 
 ### France — mature reimbursement, registry-quality data
@@ -66,7 +66,7 @@ The pattern across markets where it has been characterised (UK in particular):
 | Indicator | Value | Confidence |
 |---|---|---|
 | UK specialist-broker loading, well-controlled T1D (HbA1c consistently <7%) | **+100–200%** | reported; brief-derived |
-| German market-standard surcharge (no specialist channel comparable to UK Cura/LifeSearch) | **100–200% or decline** | reported; brief-derived (`../../evidence_brief_mortality.md` §1.1) |
+| German market-standard surcharge (no specialist channel comparable to the UK specialist brokers) | **100–200% or decline** | reported; brief-derived (`../../evidence_brief_mortality.md` §1.1) |
 | French / Swedish / NL per-channel loading bands | pending | requires-verification (not on file) |
 | US per-channel loading bands | pending | requires-verification (not on file) |
 | NL AOV: diabetic subset within ~1M uninsured ZZP'ers | not estimated | — |
@@ -84,7 +84,7 @@ The comparators suggest a specialist channel for well-controlled T1D operates in
 
 | Sub-source | Classification |
 |---|---|
-| Existing brief content (UK Cura/LifeSearch/National Friendly/Henry Dannell; NL 2027 AOV; France/Sweden context) | **Industry-channel** via the briefs |
+| Existing brief content (UK specialist brokers; NL 2027 AOV; France/Sweden context) | **Industry-channel** via the briefs |
 | Defaqto UK insurance ratings | **Industry-channel** — public but subscription-walled |
 | US JDRF-affiliated channels | **Industry-channel** — not surveyed |
 | Per-broker rate grids | **Proprietär** in most markets |
