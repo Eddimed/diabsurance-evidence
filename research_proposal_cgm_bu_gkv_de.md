@@ -21,7 +21,7 @@ Gleichzeitig hat der G-BA 2016 beschlossen, Echtzeit-CGM für Menschen mit insul
 
 ### Forschungsfrage
 
-Haben T1D-Patienten, die CGM nutzen – als Näherungsgröße für engagiertes, technikgestütztes Selbstmanagement –, niedrigere Raten von Berufsunfähigkeit und langfristiger Arbeitsunfähigkeit als T1D-Patienten mit konventioneller Selbstkontrolle (SMBG), nach Adjustierung für Alter, Geschlecht, Beruf, Diabetesdauer und Ausgangs-HbA1c?
+Haben T1D-Patienten, die CGM nutzen, niedrigere Raten von Berufsunfähigkeit und langfristiger Arbeitsunfähigkeit als T1D-Patienten mit konventioneller Selbstkontrolle (SMBG), nach Adjustierung für Alter, Geschlecht, Beruf, Diabetesdauer und Ausgangs-HbA1c?
 
 ### Studiendesign
 
@@ -31,14 +31,14 @@ Haben T1D-Patienten, die CGM nutzen – als Näherungsgröße für engagiertes, 
 **Stratifizierung**: Ausgangs-HbA1c (<7 % / 7–9 % / >9 %), Insulinapplikation (Pumpe vs. MDI)  
 **Vorab spezifizierter Test auf Effektmodifikation**: CGM × Berufsklasse (manuell / nicht-manuell, aus den DRV-Berufsgruppen) – prüft, ob der CGM-Effekt *berufsunabhängig* ist (die Annahme eines relativen Modifikators nach Raucher/Nichtraucher-Art, auf der der CRS beruht) oder mit dem Beruf *interagiert*. Der Beruf selbst ist die Einstufungsachse der BU-Basistafel, **kein** CRS-Stratifizierer; diese Analyse prüft nur, ob der Modifikator unverändert über die Klassen hinweg angewandt werden kann  
 **Primärer Endpunkt**: Erwerbsminderungsrente (DRV-Daten, ICD-verknüpft); sekundärer Endpunkt: Krankengeld-Dauer >6 Monate (GKV-Daten, §44 SGB V)  
-**Beobachtungszeitraum**: 2016–2024 (Nutzung des G-BA-Erstattungsbeschlusses von 2016 als Quelle für Unterschiede im Zugang; die Zuteilung von CGM innerhalb der erstattungsberechtigten Population ist nicht zufällig)  
+**Beobachtungszeitraum**: 2016–2026, soweit die Daten reichen – möglichst viele Jahre (Nutzung des G-BA-Erstattungsbeschlusses von 2016 als Quelle für Unterschiede im Zugang; die Zuteilung von CGM innerhalb der erstattungsberechtigten Population ist nicht zufällig)  
 **Analyse**: Propensity-Score-gematchte Überlebenszeitanalyse; latente Verlaufsmodellierung der HbA1c-Kontrolle im Follow-up  
 
 ### Datenlimitationen
 
 Das Design ist durch das begrenzt, was deutsche Routine-Abrechnungsdaten strukturell enthalten. Diese Grenzen müssen vorab benannt werden – sie prägen sowohl den Analyseplan als auch die Belastbarkeit jeder kausalen Aussage.
 
-- **Die CGM-Exposition ist eine Verordnungs-Näherung, keine Gerätedaten.** Die Exposition ist ein abgerechnetes CGM-Hilfsmittel (§33 SGB V), also *dass* ein CGM verordnet bzw. erstattet wurde, verwendet als Marker für „nutzt CGM“. Die **individuellen CGM-Kennzahlen, die die glykämische Qualität definieren (GMI, TIR, TITR, TBR, CV), sind in Abrechnungsdaten nicht enthalten** – sie liegen auf dem Gerät und in der Diabetologie-Software (LibreView, Clarity, AGP-Berichte), nie in §303-Abrechnungssätzen. Die Studie prüft daher *CGM-Nutzung als Näherungsgröße für engagiertes Selbstmanagement*, **nicht** den abgestuften Effekt der glykämischen Einstellungsqualität. Fehlklassifikation tritt in beide Richtungen auf: Eine Verordnung belegt keine dauerhafte Nutzung, und die SMBG-Vergleichsgruppe kann nicht erfasste CGM-Nutzung außerhalb der GKV-Erstattung enthalten.
+- **Die CGM-Exposition ist eine Verordnungs-Näherung, ohne CGM-Kennzahlen.** Die Exposition ist ein abgerechnetes CGM-Hilfsmittel (§33 SGB V), also *dass* ein CGM verordnet bzw. erstattet wurde, verwendet als Marker für „nutzt CGM“. Die **individuellen CGM-Kennzahlen, die die glykämische Qualität definieren (GMI, TIR, TITR, TBR, CV), sind in Abrechnungsdaten nicht enthalten** – sie liegen auf dem Gerät und in der Diabetologie-Software (LibreView, Clarity, AGP-Berichte), nie in §303-Abrechnungssätzen. Die Studie prüft daher *CGM-Nutzung als Näherungsgröße für engagiertes Selbstmanagement* oder *Biofeedback*, **nicht** den abgestuften Effekt der glykämischen Einstellungsqualität. Fehlklassifikation tritt in beide Richtungen auf: Eine Verordnung belegt keine dauerhafte Nutzung, und die SMBG-Vergleichsgruppe kann nicht erfasste CGM-Nutzung außerhalb der GKV-Erstattung enthalten.
 
 - **HbA1c-Werte sind nicht in den §303-Abrechnungsdaten enthalten.** Routine-Abrechnungsdaten erfassen, *dass* ein Labor abgerechnet wurde (EBM-Ziffer), nicht das numerische Ergebnis. Die Stratifizierung nach Ausgangs-HbA1c (<7 % / 7–9 % / >9 %) und die Modellierung des HbA1c-Verlaufs **erfordern daher eine zusätzliche Datenquelle** – DMP-Dokumentation (strukturierte HbA1c-Felder) oder eine Verknüpfung mit Labordaten –, die bereits bei der Antragstellung gesichert werden muss. Ohne diese Verknüpfung ist eine HbA1c-Adjustierung allein aus Abrechnungsdaten nicht möglich, und dem Propensity-Modell fehlt sein wichtigster klinischer Confounder.
 
@@ -46,7 +46,7 @@ Das Design ist durch das begrenzt, was deutsche Routine-Abrechnungsdaten struktu
 
 - **Granularität der Endpunktverknüpfung.** Erwerbsminderungsrente (DRV) und Krankengeld >6 Monate (GKV §44) sind ICD-verknüpfte administrative Endpunkte; die Zuordnung einer EM-Rente speziell zum Diabetes gegenüber einer komorbiden Ursache hängt von der Kodierpraxis ab, und die beiden Datenhalter (FDZ Gesundheit, DRV-FDZ) müssen auf Pseudonymebene verknüpft werden, was der Vorschlag ausdrücklich vorsehen muss.
 
-*Konsequenz:* Dieselbe strukturelle Lücke wiederholt sich im gesamten Ökosystem – die Biomarker-Auflösung, auf die der CRS (CGM Risk Score) angewiesen ist (TIR/TBR/CV), existiert nur in der CGM-Datenschicht, nicht in Routine-Abrechnungsdaten oder bestehenden Voranfrage-Kanälen (vgl. `evidence/public_data.md` Quelle 4 zur reinen HbA1c-Risikovoranfrage von myLife). Diese Studie kann die *Richtung* des CGM-Signals auf die Inzidenz von Berufsunfähigkeit validieren; der *abgestufte* Biomarker-Effekt, auf dem das Produkt seine Preise aufbaut, erfordert einen eigenen CGM-Datenpfad, keine Abrechnungsdaten-Verknüpfung.
+*Konsequenz:* Dieselbe strukturelle Lücke wiederholt sich im gesamten Ökosystem – die Biomarker-Auflösung, auf die der CRS (CGM-Risikoscore) angewiesen ist (TIR/TBR/CV), existiert nur in der CGM-Datenschicht, nicht in Routine-Abrechnungsdaten oder bestehenden Voranfrage-Kanälen (vgl. `evidence/public_data.md` Quelle 4 zur reinen HbA1c-Risikovoranfrage von myLife). Diese Studie kann die *Richtung* des CGM-Signals auf die Inzidenz von Berufsunfähigkeit validieren; der *abgestufte* Biomarker-Effekt, auf dem das Produkt seine Preise aufbaut, erfordert einen zusätzlichen CGM-Datenpfad.
 
 ### Designvarianten: Biomarker-Erweiterung
 

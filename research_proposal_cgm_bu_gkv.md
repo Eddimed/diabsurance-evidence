@@ -19,7 +19,7 @@ In 2016 the G-BA decided to fund real-time CGM for people with insulin-dependent
 
 ### Research Question
 
-Do T1D patients using CGM — as a proxy for engaged, technology-assisted self-management — have lower rates of occupational disability and long-term work incapacity compared to T1D patients on conventional self-monitoring (SMBG), after adjusting for age, sex, occupation, diabetes duration, and baseline HbA1c?
+Do T1D patients using CGM have lower rates of occupational disability and long-term work incapacity compared to T1D patients on conventional self-monitoring (SMBG), after adjusting for age, sex, occupation, diabetes duration, and baseline HbA1c?
 
 ### Study Design
 
@@ -29,14 +29,14 @@ Do T1D patients using CGM — as a proxy for engaged, technology-assisted self-m
 **Stratification**: Baseline HbA1c (<7% / 7–9% / >9%), insulin delivery mode (pump vs. MDI)  
 **Pre-specified effect-modification test**: CGM × occupation class (manual / non-manual, from DRV Berufsgruppen) — tests whether the CGM effect is *occupation-independent* (the smoker/non-smoker-style relative-modifier assumption the CRS rests on) or *interacts* with occupation. Occupation itself is the base BU-table's rating axis, **not** a CRS stratifier; this analysis only checks whether the modifier can be applied across classes unchanged  
 **Primary outcome**: Erwerbsminderungsrente (DRV data, ICD-linked); secondary outcome: Krankengeld duration >6 months (GKV data, §44 SGB V)  
-**Observation period**: 2016–2024 (using the 2016 G-BA CGM coverage decision as a source of variation in access; allocation of CGM within the covered population is not random)  
+**Observation period**: 2016–2026, as far as the data reach — as many years as possible (using the 2016 G-BA CGM coverage decision as a source of variation in access; allocation of CGM within the covered population is not random)  
 **Analysis**: Propensity-score matched survival analysis; latent trajectory modelling of HbA1c control over follow-up  
 
 ### Data Limitations
 
 The design is constrained by what German routine claims data structurally contain. These limits must be stated up front — they shape both the analysis plan and the strength of any causal claim.
 
-- **CGM exposure is a prescription proxy, not device data.** The exposure is a billed CGM Hilfsmittel (§33 SGB V) — i.e. *that* a CGM was prescribed/reimbursed, used as a marker for "uses CGM". The **individual-level CGM metrics that define glycemic quality (GMI, TIR, TITR, TBR, CV) are not present in claims data** — they live on the device and in diabetology software (LibreView, Clarity, AGP reports), never in §303 billing records. The study therefore tests *CGM use as a proxy for engaged self-management*, **not** the graded effect of glycemic control quality. Misclassification is bidirectional: a prescription does not confirm sustained wear, and the SMBG comparator may include unrecorded CGM use obtained outside GKV reimbursement.
+- **CGM exposure is a prescription proxy, without CGM metrics.** The exposure is a billed CGM Hilfsmittel (§33 SGB V) — i.e. *that* a CGM was prescribed/reimbursed, used as a marker for "uses CGM". The **individual-level CGM metrics that define glycemic quality (GMI, TIR, TITR, TBR, CV) are not present in claims data** — they live on the device and in diabetology software (LibreView, Clarity, AGP reports), never in §303 billing records. The study therefore tests *CGM use as a proxy for engaged self-management* or *biofeedback*, **not** the graded effect of glycemic control quality. Misclassification is bidirectional: a prescription does not confirm sustained wear, and the SMBG comparator may include unrecorded CGM use obtained outside GKV reimbursement.
 
 - **HbA1c values are not in §303 claims data.** Routine claims record *that* a lab was billed (EBM code), not the numeric result. Baseline-HbA1c stratification (<7% / 7–9% / >9%) and HbA1c-trajectory modelling therefore **require an additional data source** — DMP-Dokumentation (structured HbA1c fields) or a lab-data linkage — which must be secured at application stage. Absent that linkage, HbA1c adjustment is not feasible from claims alone, and the propensity model loses its most important clinical confounder.
 
